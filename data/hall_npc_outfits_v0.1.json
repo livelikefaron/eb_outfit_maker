@@ -1,0 +1,2225 @@
+{
+  "meta": {
+    "id": "hall_npc_outfits_v0.1",
+    "version": "0.1",
+    "created": "2026-11-29",
+    "author": "Plots",
+    "title": "Hall of Ascension NPC outfit pools",
+    "purpose": "Structured garment pools for a ComfyUI node that randomly dresses background NPCs in the Hall of Ascension. Built only from the nine Chapter 1 featured courtiers (C1-C9). Items and colours may be recombined; no new garment types are introduced.",
+    "sources": [
+      "CH1_NPC_CAST_v0.9_PROPOSAL.md, item 6 (Outfit) for C1-C9, and the summary Outfit type column.",
+      "Court front and turn-around sheets in /workspace/plots_npc_outfits_v09/ (Faron's Eternal Bloom/Cast designs, 2026-11-29). Renders win over the written line where they disagree.",
+      "Faron, 2026-11-29 13:13 CST: Genevra (C7) wears no underwear, only lace-top stockings.",
+      "fq #272: hall courtiers may be diverse and colourful.",
+      "Series bible: adult cast only."
+    ],
+    "scope": {
+      "sexes": [
+        "male",
+        "female"
+      ],
+      "named_courtiers": 9,
+      "male_courtiers": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "female_courtiers": [
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9"
+      ],
+      "not_in_pools": "Honour-guard tunics (G1-G3) are out of scope. No jewellery and no waistcoat appear on any of the nine, so those types are omitted and listed in the base negative prompt."
+    },
+    "canon_notes": [
+      "Adults only. Do not emit child or underage tags.",
+      "Lady Genevra Dunmore (C7) wears no underwear under the strapless wrap minidress, only black lace-top thigh-high stockings (Faron, 2026-11-29 13:13 CST). When the wrap gives way there is nothing between the court and the full show. The v0.9 outfit line does not yet record this; the preset and the f_no_underwear item do.",
+      "Her dress-fail gag still needs a strapless bodice held up by fit alone and a wrap overlap at the slit that can open. That construction stays on the dress item so random NPCs can reuse the garment type without copying her exact charcoal-and-black preset.",
+      "Hall courtiers may be diverse and colourful (fq #272).",
+      "None of the nine wear jewellery or a waistcoat. Men wear no long necktie, only a bow tie or none."
+    ]
+  },
+  "generator_policy": {
+    "avoid_exact_preset_combinations": true,
+    "default_exclude_presets": true,
+    "preset_match_fields": [
+      "item_ids",
+      "colours"
+    ],
+    "preset_match_note": "A random outfit is an exact preset duplicate when its non-empty item ids and their chosen colours match a C1-C9 preset. Reroll those. Fabric differences alone do not distinguish a duplicate. The exclude-presets toggle can turn this off if a named courtier must be reproduced from a preset.",
+    "recombine_items_and_colours": true,
+    "do_not_invent_garment_types": true,
+    "adults_only": true,
+    "pools_are_sex_separate": true,
+    "reveal_of_outfit": "max of the reveal values on the chosen items (empty items count as 0). Reroll if the result is outside the requested min/max.",
+    "colour_choice": "Pick each item's colour from that item's allowed_colours. If palette_lock is a non-empty list of palette names, restrict choices to the intersection of allowed_colours and the lock. Skip the item (or reroll the slot) if the intersection is empty.",
+    "accessories_selection": "multiple independent optional items, not a single pick. An empty list means no accessories.",
+    "underwear_visibility_selection": "multiple items allowed (C6 wears a visible bra and show-through briefs together). f_no_underwear is incompatible with any visible-underwear item.",
+    "one_piece_mutex": "A non-empty one-piece dress replaces top and bottom. Separates replace the one-piece. Pick the silhouette first for women (weights in weighting.female.silhouette).",
+    "seed": "The same seed and inputs must yield the same outfit. A different seed must be able to yield a different outfit, for crowd fills."
+  },
+  "reveal_levels": {
+    "0": "Fully covered. No torso or thigh skin. Collar closed. Hands and face only.",
+    "1": "Slight reveal. Open collar or a little bare throat. Still a closed torso.",
+    "2": "Moderate reveal. Bare arms, shoulders or back; short hem with bare thighs; plunging neckline or open back. Underwear is not the focus.",
+    "3": "High reveal. Visible bra, show-through briefs, no underwear under a short or slit garment, or a top opened below the bust."
+  },
+  "colour_palette": [
+    {
+      "name": "ivory",
+      "hex": "#F1EAE1",
+      "notes": "Midtone of C1 frock coat and trousers, C3 blazer, C9 satin dress, C6 blouse, C4 suit (slightly cooler in the render), C8 pumps and C9 flats. Warm parchment off-white."
+    },
+    {
+      "name": "white",
+      "hex": "#F7F1EA",
+      "notes": "C2 contrast collar and cuffs, C8 lace-top stockings, C9 opaque tights, pale stripe/pinstripe accent, highlights on ivory garments. Slightly brighter than ivory."
+    },
+    {
+      "name": "black",
+      "hex": "#1A1816",
+      "notes": "C1 shirt, pocket square and oxfords; C2 coat, bow tie, trousers, belt and oxfords; C3 trousers, belt, blazer buttons and oxfords; C5 skirt and stockings; C6 bra, stocking bands and pumps; C7 stockings and pumps; C8 lace bra and garter bands. Illustrated black, slightly warm."
+    },
+    {
+      "name": "lilac",
+      "hex": "#B089C4",
+      "notes": "C2 shirt body. Midtone sampled around #A88BBF to #B395C9, with paler highlights on the white stripes."
+    },
+    {
+      "name": "burgundy",
+      "hex": "#6A2C36",
+      "notes": "Family shared by C3 open-neck shirt (darker midtone around #562830) and C6 sheer midi skirt (brighter around #722C36)."
+    },
+    {
+      "name": "dove_grey",
+      "hex": "#B8B2B1",
+      "notes": "C4 shirt, midtone of the snug grey button-up."
+    },
+    {
+      "name": "charcoal",
+      "hex": "#3A332E",
+      "notes": "C7 wrap minidress. Warm charcoal, slightly brown-grey, midtones around #35302C to #3A332E."
+    },
+    {
+      "name": "deep_purple",
+      "hex": "#4E3360",
+      "notes": "C5 satin blouse, patent stilettos and garter straps. Midtones around #4B335A to #5F3F6D, with lilac-white pinstripe highlights on the blouse."
+    },
+    {
+      "name": "sage",
+      "hex": "#4E6750",
+      "notes": "C8 crushed-velvet plunge top. Midtones around #4A624B to #546E54, lighter pile highlights around #8EA885."
+    },
+    {
+      "name": "navy",
+      "hex": "#243055",
+      "notes": "C9 wool shawl. Midtones around #212B4B to #2A355C."
+    },
+    {
+      "name": "dark_burgundy",
+      "hex": "#4A1A22",
+      "notes": "C6 briefs showing through the sheer skirt, front and back. Darker and more opaque than the skirt's burgundy."
+    },
+    {
+      "name": "silver",
+      "hex": "#C5C0BE",
+      "notes": "C4 belt buckle. The v0.9 line calls it a plain silver buckle; the render is pale metallic grey."
+    },
+    {
+      "name": "gold",
+      "hex": "#C4A35A",
+      "notes": "C8 small garter clips. Approximate; the hardware is tiny in the sheet."
+    },
+    {
+      "name": "tan",
+      "hex": "#C4A07A",
+      "notes": "C9 ballet-flat heels. Approximate from the turn-around sheet (low tan heels in the v0.9 line)."
+    },
+    {
+      "name": "dark_brown",
+      "hex": "#3A2418",
+      "notes": "C4 white lace-up soles. The v0.9 line says brown soles."
+    }
+  ],
+  "fabrics": [
+    {
+      "id": "suiting_wool",
+      "prompt": "suiting wool",
+      "notes": "Men's frock coats, blazer, suit jacket and trousers. Fine formal wool from the tailored look of C1-C4."
+    },
+    {
+      "id": "shirting",
+      "prompt": "fine shirting",
+      "notes": "Men's shirts (C1-C4). C3's burgundy shirt has a slight sheen but is still a shirt cloth, not named as satin in the v0.9 line."
+    },
+    {
+      "id": "satin",
+      "prompt": "satin",
+      "notes": "Named in v0.9 for C5's blouse and C9's halter dress. Visible sheen on both sheets."
+    },
+    {
+      "id": "chiffon",
+      "prompt": "sheer chiffon",
+      "notes": "Named in v0.9 for C6's midi skirt."
+    },
+    {
+      "id": "crushed_velvet",
+      "prompt": "crushed velvet",
+      "notes": "Named in v0.9 for C8's plunge top and pencil miniskirt. Pile variation is visible on the sheet."
+    },
+    {
+      "id": "patent_leather",
+      "prompt": "patent leather",
+      "notes": "Named in v0.9 for C5, C6 and C7 pumps. High shine on the sheets."
+    },
+    {
+      "id": "leather",
+      "prompt": "leather",
+      "notes": "C1-C3 oxfords, C2-C4 belts. C4's white shoes are leather too, with brown soles."
+    },
+    {
+      "id": "lace",
+      "prompt": "lace",
+      "notes": "C7 stocking tops; C8 bra, stocking tops and thigh garter bands. C6 briefs look slightly patterned through the chiffon; treated as a show-through brief, not as a new lace-brief type."
+    },
+    {
+      "id": "sheer_hosiery",
+      "prompt": "sheer hosiery",
+      "notes": "Thigh-high stockings on C5, C6, C7 and C8. Skin tone shows through."
+    },
+    {
+      "id": "opaque_hosiery",
+      "prompt": "opaque hosiery",
+      "notes": "C9 white tights."
+    },
+    {
+      "id": "matte_stretch",
+      "prompt": "matte stretch fabric",
+      "notes": "Judgement call for C7's dress. The v0.9 line does not name a fabric. The sheet is matte, with no satin sheen and no velvet pile, so this is recorded as matte stretch (crepe or ponte-like), not as satin or velvet."
+    },
+    {
+      "id": "semi_sheer_voile",
+      "prompt": "semi-sheer voile",
+      "notes": "C6 blouse. The v0.9 line calls it a semi-sheer collared blouse; light cloth with some sheerness at the sleeves and back."
+    },
+    {
+      "id": "heavy_wool",
+      "prompt": "heavy wool",
+      "notes": "Named in v0.9 for C9's navy shawl."
+    },
+    {
+      "id": "cloth",
+      "prompt": "cloth",
+      "notes": "C1 pocket square. Too small on the sheet to name a more specific cloth; not labelled silk in the source."
+    }
+  ],
+  "patterns": [
+    {
+      "id": "solid",
+      "prompt": "solid"
+    },
+    {
+      "id": "fine_white_vertical_stripes",
+      "prompt": "fine white vertical stripes",
+      "source_courtiers": [
+        "C2"
+      ]
+    },
+    {
+      "id": "fine_pale_pinstripes",
+      "prompt": "fine pale pinstripes",
+      "source_courtiers": [
+        "C3"
+      ]
+    },
+    {
+      "id": "thin_violet_white_pinstripes",
+      "prompt": "thin violet-white vertical pinstripes",
+      "source_courtiers": [
+        "C5"
+      ]
+    }
+  ],
+  "slot_rules": {
+    "outerwear": {
+      "selection": "single",
+      "empty_allowed": true
+    },
+    "top": {
+      "selection": "single",
+      "empty_allowed": true,
+      "empty_when": "one_piece is set"
+    },
+    "neckwear": {
+      "selection": "single",
+      "empty_allowed": true
+    },
+    "bottom": {
+      "selection": "single",
+      "empty_allowed": true,
+      "empty_when": "one_piece is set"
+    },
+    "one_piece": {
+      "selection": "single",
+      "empty_allowed": true,
+      "mutex_with": [
+        "top",
+        "bottom"
+      ]
+    },
+    "legwear": {
+      "selection": "single",
+      "empty_allowed": true
+    },
+    "underwear_visibility": {
+      "selection": "multiple",
+      "empty_allowed": true,
+      "note": "C6 combines a visible bra with show-through briefs. f_no_underwear cannot combine with visible-underwear items."
+    },
+    "footwear": {
+      "selection": "single",
+      "empty_allowed": false
+    },
+    "accessories": {
+      "selection": "multiple",
+      "empty_allowed": true,
+      "note": "Each accessory is independently optional. An empty list is none."
+    }
+  },
+  "incompatibility_rules": [
+    {
+      "id": "one_piece_mutex",
+      "rule": "If one_piece is a non-empty dress, top and bottom must be empty. If top or bottom is set, one_piece must be empty."
+    },
+    {
+      "id": "no_neckwear_with_open_collar",
+      "rule": "m_bow_tie is incompatible with m_open_collar_pinstripe_shirt. A bow tie needs a closed collar (m_closed_collar_shirt or m_contrast_collar_striped_shirt)."
+    },
+    {
+      "id": "pocket_square_needs_breast_pocket",
+      "rule": "m_pocket_square requires m_frock_coat or m_suit_jacket. The C3 blazer was not drawn with a breast pocket or a square."
+    },
+    {
+      "id": "belt_needs_trousers",
+      "rule": "m_belt requires m_flat_front_trousers or m_slim_flat_front_trousers."
+    },
+    {
+      "id": "show_through_needs_sheer_skirt",
+      "rule": "f_show_through_briefs requires f_sheer_slit_midi_skirt, the only sheer bottom in the pools."
+    },
+    {
+      "id": "visible_bra_needs_opening",
+      "rule": "f_visible_smooth_bra and f_visible_lace_bra require f_sheer_open_blouse or f_plunge_wrap_top. They do not pair with the closed sleeveless pinstripe blouse, the strapless wrap minidress, or the halter dress (none of those sources show a bra)."
+    },
+    {
+      "id": "no_underwear_exclusive",
+      "rule": "f_no_underwear is incompatible with f_visible_smooth_bra, f_visible_lace_bra and f_show_through_briefs. It is the C7 canon state and is at home on f_strapless_wrap_minidress, but may be recombined with other female silhouettes."
+    },
+    {
+      "id": "bow_tie_with_contrast_or_closed_shirt",
+      "rule": "m_bow_tie should be paired with m_contrast_collar_striped_shirt when possible (C2). It may also sit on m_closed_collar_shirt. Never on an open collar."
+    }
+  ],
+  "negative_prompt_base": "jewellery, necklace, earrings, bracelet, ring, crown, waistcoat, vest, necktie, long tie, logo, watermark, text, child, loli, underage, teen",
+  "negative_prompt_by_sex": {
+    "male": "dress, skirt, blouse, bra, panties, stockings, garter, high heels, shawl",
+    "female": "frock coat, bow tie, beard, moustache, waistcoat"
+  },
+  "prompt_assembly": {
+    "order": [
+      "outerwear",
+      "top",
+      "neckwear",
+      "bottom",
+      "one_piece",
+      "legwear",
+      "underwear_visibility",
+      "footwear",
+      "accessories"
+    ],
+    "item_template": "Join the chosen item prompt strings, after substituting {colour}, {fabric} and any colour_prompt_extras, with commas. Skip empty items. For multi-select slots, join each chosen item. Prepend a short sex tag such as 'man, formal hall courtier' or 'woman, formal hall courtier'.",
+    "colour_fabric": "Prefer the form '{colour} {fabric}' before the garment name when both are set."
+  },
+  "pools": {
+    "male": {
+      "outerwear": [
+        {
+          "id": "m_frock_coat",
+          "slot": "outerwear",
+          "prompt": "knee-length {colour} {fabric} frock coat, single-breasted, notch lapels, flap pockets, centre back vent, worn open",
+          "allowed_colours": [
+            "ivory",
+            "black"
+          ],
+          "fabrics": [
+            "suiting_wool"
+          ],
+          "reveal": 0,
+          "source_courtiers": [
+            "C1",
+            "C2"
+          ],
+          "weight": 2,
+          "notes": "C1 ivory, C2 black. Knee-length with a slightly cutaway front hem. Has a breast pocket (C1 carries a pocket square).",
+          "details": [
+            "single-breasted",
+            "notch lapels",
+            "flap pockets",
+            "centre back vent",
+            "breast pocket",
+            "worn open",
+            "knee-length"
+          ],
+          "incompatible_with": [],
+          "is_empty": false,
+          "allowed_patterns": [
+            "solid"
+          ]
+        },
+        {
+          "id": "m_blazer",
+          "slot": "outerwear",
+          "prompt": "hip-length {colour} {fabric} single-breasted blazer, notch lapels, two black buttons, flap pockets, four-button cuffs, worn open",
+          "allowed_colours": [
+            "ivory",
+            "white",
+            "black"
+          ],
+          "fabrics": [
+            "suiting_wool"
+          ],
+          "reveal": 0,
+          "source_courtiers": [
+            "C3"
+          ],
+          "weight": 1,
+          "notes": "Kept distinct from the suit jacket: hip-length, sharper cut, contrast black buttons, four-button cuffs. C3 is ivory/white. Black added so colours can be recombined; the cut itself is from C3 only. No breast pocket observed, so no pocket square.",
+          "details": [
+            "hip-length",
+            "single-breasted",
+            "notch lapels",
+            "two black buttons",
+            "flap pockets",
+            "four-button cuffs",
+            "worn open"
+          ],
+          "incompatible_with": [
+            "m_pocket_square"
+          ],
+          "is_empty": false,
+          "allowed_patterns": [
+            "solid"
+          ]
+        },
+        {
+          "id": "m_suit_jacket",
+          "slot": "outerwear",
+          "prompt": "hip-length {colour} {fabric} single-breasted suit jacket, notch lapels, two matching buttons, breast pocket, flap pockets, worn open",
+          "allowed_colours": [
+            "ivory",
+            "white",
+            "black"
+          ],
+          "fabrics": [
+            "suiting_wool"
+          ],
+          "reveal": 0,
+          "source_courtiers": [
+            "C4"
+          ],
+          "weight": 1,
+          "notes": "C4 white jacket with two white buttons and a breast pocket (empty in the source, but the pocket is there). Distinct from the C3 blazer: matching-colour buttons, breast pocket, worn as a suit with same-colour trousers in the preset.",
+          "details": [
+            "hip-length",
+            "single-breasted",
+            "notch lapels",
+            "two matching buttons",
+            "breast pocket",
+            "flap pockets",
+            "worn open"
+          ],
+          "incompatible_with": [],
+          "is_empty": false,
+          "allowed_patterns": [
+            "solid"
+          ]
+        },
+        {
+          "id": "m_outerwear_none",
+          "slot": "outerwear",
+          "prompt": "",
+          "allowed_colours": [],
+          "fabrics": [],
+          "reveal": 0,
+          "source_courtiers": [],
+          "weight": 0.4,
+          "is_empty": true,
+          "notes": "Empty option. All four source men wear a coat or jacket, so keep this weight low. Incompatible with a pocket square.",
+          "incompatible_with": [
+            "m_pocket_square"
+          ],
+          "allowed_patterns": [
+            "solid"
+          ]
+        }
+      ],
+      "top": [
+        {
+          "id": "m_closed_collar_shirt",
+          "slot": "top",
+          "prompt": "{colour} {fabric} collared button-up shirt, buttoned to the collar, tucked in, cuffs showing at the wrists",
+          "allowed_colours": [
+            "black",
+            "dove_grey",
+            "white",
+            "ivory",
+            "burgundy",
+            "lilac"
+          ],
+          "fabrics": [
+            "shirting"
+          ],
+          "reveal": 0,
+          "source_courtiers": [
+            "C1",
+            "C4"
+          ],
+          "weight": 2,
+          "notes": "C1 black, C4 dove grey. Solid, no contrast collar. Buttoned to the collar, no tie required. Other palette colours allowed for recombination.",
+          "allowed_patterns": [
+            "solid"
+          ],
+          "details": [
+            "collared",
+            "buttoned to the collar",
+            "tucked in",
+            "cuffs showing"
+          ],
+          "incompatible_with": [],
+          "is_empty": false
+        },
+        {
+          "id": "m_contrast_collar_striped_shirt",
+          "slot": "top",
+          "prompt": "{colour} {fabric} shirt with fine white vertical stripes, white collar and white cuffs, buttoned, tucked in",
+          "allowed_colours": [
+            "lilac",
+            "burgundy",
+            "dove_grey",
+            "black",
+            "ivory"
+          ],
+          "fabrics": [
+            "shirting"
+          ],
+          "reveal": 0,
+          "source_courtiers": [
+            "C2"
+          ],
+          "weight": 1,
+          "notes": "C2 lilac with white stripes and a white contrast collar and cuffs, white buttons. The contrast collar and cuffs stay white (a construction detail). If palette_lock excludes white, skip this item. Built for a bow tie, but may be worn without one.",
+          "allowed_patterns": [
+            "fine_white_vertical_stripes"
+          ],
+          "requires_colours": [
+            "white"
+          ],
+          "details": [
+            "fine white vertical stripes",
+            "white contrast collar",
+            "white contrast cuffs",
+            "buttoned",
+            "tucked in"
+          ],
+          "incompatible_with": [],
+          "is_empty": false
+        },
+        {
+          "id": "m_open_collar_pinstripe_shirt",
+          "slot": "top",
+          "prompt": "{colour} {fabric} shirt with fine pale pinstripes, collar open and unbuttoned at the throat, cuffs showing at the wrists, tucked in",
+          "allowed_colours": [
+            "burgundy",
+            "lilac",
+            "black",
+            "dove_grey",
+            "ivory",
+            "white"
+          ],
+          "fabrics": [
+            "shirting"
+          ],
+          "reveal": 1,
+          "source_courtiers": [
+            "C3"
+          ],
+          "weight": 1,
+          "notes": "C3 burgundy with fine pale pinstripes, open at the throat. Incompatible with a bow tie.",
+          "allowed_patterns": [
+            "fine_pale_pinstripes"
+          ],
+          "incompatible_with": [
+            "m_bow_tie"
+          ],
+          "details": [
+            "fine pale pinstripes",
+            "open collar",
+            "unbuttoned at the throat",
+            "cuffs showing",
+            "tucked in"
+          ],
+          "is_empty": false
+        }
+      ],
+      "neckwear": [
+        {
+          "id": "m_bow_tie",
+          "slot": "neckwear",
+          "prompt": "{colour} bow tie",
+          "allowed_colours": [
+            "black",
+            "ivory",
+            "white",
+            "burgundy",
+            "deep_purple",
+            "navy"
+          ],
+          "fabrics": [
+            "cloth"
+          ],
+          "reveal": 0,
+          "source_courtiers": [
+            "C2"
+          ],
+          "weight": 1,
+          "notes": "C2 black bow tie. Other formal colours allowed for recombination. Requires a closed collar.",
+          "incompatible_with": [
+            "m_open_collar_pinstripe_shirt"
+          ],
+          "is_empty": false,
+          "allowed_patterns": [
+            "solid"
+          ]
+        },
+        {
+          "id": "m_neckwear_none",
+          "slot": "neckwear",
+          "prompt": "",
+          "allowed_colours": [],
+          "fabrics": [],
+          "reveal": 0,
+          "source_courtiers": [
+            "C1",
+            "C3",
+            "C4"
+          ],
+          "weight": 3,
+          "is_empty": true,
+          "notes": "C1, C3 and C4 wear no tie. A long necktie is not in the pools and belongs in the negative prompt.",
+          "incompatible_with": [],
+          "allowed_patterns": [
+            "solid"
+          ]
+        }
+      ],
+      "bottom": [
+        {
+          "id": "m_flat_front_trousers",
+          "slot": "bottom",
+          "prompt": "{colour} {fabric} flat-front trousers, creased",
+          "allowed_colours": [
+            "ivory",
+            "white",
+            "black"
+          ],
+          "fabrics": [
+            "suiting_wool"
+          ],
+          "reveal": 0,
+          "source_courtiers": [
+            "C1",
+            "C2",
+            "C4"
+          ],
+          "weight": 3,
+          "notes": "C1 ivory, C2 black, C4 white. Straight formal trousers.",
+          "details": [
+            "flat-front",
+            "creased"
+          ],
+          "incompatible_with": [],
+          "is_empty": false,
+          "allowed_patterns": [
+            "solid"
+          ]
+        },
+        {
+          "id": "m_slim_flat_front_trousers",
+          "slot": "bottom",
+          "prompt": "slim {colour} {fabric} flat-front trousers, creased",
+          "allowed_colours": [
+            "black",
+            "ivory",
+            "white"
+          ],
+          "fabrics": [
+            "suiting_wool"
+          ],
+          "reveal": 0,
+          "source_courtiers": [
+            "C3"
+          ],
+          "weight": 1,
+          "notes": "C3 slim black trousers. Same garment family as the flat-front trousers, narrower cut.",
+          "details": [
+            "slim",
+            "flat-front",
+            "creased"
+          ],
+          "incompatible_with": [],
+          "is_empty": false,
+          "allowed_patterns": [
+            "solid"
+          ]
+        }
+      ],
+      "one_piece": [
+        {
+          "id": "m_one_piece_none",
+          "slot": "one_piece",
+          "prompt": "",
+          "allowed_colours": [],
+          "fabrics": [],
+          "reveal": 0,
+          "source_courtiers": [
+            "C1",
+            "C2",
+            "C3",
+            "C4"
+          ],
+          "weight": 1,
+          "is_empty": true,
+          "notes": "No male one-piece was observed. Do not invent a robe or jumpsuit.",
+          "incompatible_with": [],
+          "allowed_patterns": [
+            "solid"
+          ]
+        }
+      ],
+      "legwear": [
+        {
+          "id": "m_legwear_none",
+          "slot": "legwear",
+          "prompt": "",
+          "allowed_colours": [],
+          "fabrics": [],
+          "reveal": 0,
+          "source_courtiers": [
+            "C1",
+            "C2",
+            "C3",
+            "C4"
+          ],
+          "weight": 1,
+          "is_empty": true,
+          "notes": "No male hosiery was observed. Trousers cover the legs.",
+          "incompatible_with": [],
+          "allowed_patterns": [
+            "solid"
+          ]
+        }
+      ],
+      "underwear_visibility": [
+        {
+          "id": "m_underwear_none_visible",
+          "slot": "underwear_visibility",
+          "prompt": "",
+          "allowed_colours": [],
+          "fabrics": [],
+          "reveal": 0,
+          "source_courtiers": [
+            "C1",
+            "C2",
+            "C3",
+            "C4"
+          ],
+          "weight": 1,
+          "is_empty": true,
+          "notes": "No male underwear is visible on any source sheet. Do not invent a visible-underwear item for men.",
+          "incompatible_with": [],
+          "allowed_patterns": [
+            "solid"
+          ]
+        }
+      ],
+      "footwear": [
+        {
+          "id": "m_laceup_oxfords",
+          "slot": "footwear",
+          "prompt": "{colour} {fabric} lace-up oxfords",
+          "allowed_colours": [
+            "black",
+            "white"
+          ],
+          "fabrics": [
+            "leather"
+          ],
+          "reveal": 0,
+          "source_courtiers": [
+            "C1",
+            "C2",
+            "C3",
+            "C4"
+          ],
+          "weight": 1,
+          "notes": "C1-C3 black leather lace-up oxfords. C4 white lace-up shoes with brown soles (colour_prompt_extras). One footwear type; colour carries the C4 sole detail.",
+          "colour_prompt_extras": {
+            "white": "brown soles"
+          },
+          "colour_weights": {
+            "black": 3,
+            "white": 1
+          },
+          "details": [
+            "lace-up",
+            "oxfords"
+          ],
+          "incompatible_with": [],
+          "is_empty": false,
+          "allowed_patterns": [
+            "solid"
+          ]
+        }
+      ],
+      "accessories": [
+        {
+          "id": "m_pocket_square",
+          "slot": "accessories",
+          "prompt": "{colour} pocket square in the breast pocket",
+          "allowed_colours": [
+            "black",
+            "ivory",
+            "white",
+            "burgundy",
+            "lilac",
+            "navy"
+          ],
+          "fabrics": [
+            "cloth"
+          ],
+          "reveal": 0,
+          "source_courtiers": [
+            "C1"
+          ],
+          "weight": 1,
+          "include_chance": 0.25,
+          "notes": "C1 black pocket square. Requires a frock coat or suit jacket. Independent of the belt.",
+          "incompatible_with": [
+            "m_outerwear_none",
+            "m_blazer"
+          ],
+          "is_empty": false,
+          "allowed_patterns": [
+            "solid"
+          ]
+        },
+        {
+          "id": "m_belt",
+          "slot": "accessories",
+          "prompt": "{colour} {fabric} belt",
+          "allowed_colours": [
+            "black",
+            "white",
+            "ivory",
+            "dark_brown"
+          ],
+          "fabrics": [
+            "leather"
+          ],
+          "reveal": 0,
+          "source_courtiers": [
+            "C2",
+            "C3",
+            "C4"
+          ],
+          "weight": 3,
+          "include_chance": 0.75,
+          "notes": "C2 and C3 black belt; C4 white belt with a plain silver buckle (add the buckle phrase when colour is white, as in the source). Independent of the pocket square.",
+          "colour_prompt_extras": {
+            "white": "plain silver buckle"
+          },
+          "incompatible_with": [],
+          "is_empty": false,
+          "allowed_patterns": [
+            "solid"
+          ]
+        }
+      ]
+    },
+    "female": {
+      "outerwear": [
+        {
+          "id": "f_outerwear_none",
+          "slot": "outerwear",
+          "prompt": "",
+          "allowed_colours": [],
+          "fabrics": [],
+          "reveal": 0,
+          "source_courtiers": [
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9"
+          ],
+          "weight": 1,
+          "is_empty": true,
+          "notes": "None of the five women wears a coat or jacket. The navy shawl is an accessory, not outerwear. Do not put male frock coats or blazers in this pool.",
+          "incompatible_with": [],
+          "allowed_patterns": [
+            "solid"
+          ]
+        }
+      ],
+      "top": [
+        {
+          "id": "f_sleeveless_pinstripe_blouse",
+          "slot": "top",
+          "prompt": "sleeveless {colour} {fabric} blouse with thin violet-white vertical pinstripes, pointed collar, dark-button front, tucked in",
+          "allowed_colours": [
+            "deep_purple",
+            "burgundy",
+            "navy",
+            "black",
+            "ivory",
+            "sage",
+            "lilac"
+          ],
+          "fabrics": [
+            "satin"
+          ],
+          "reveal": 2,
+          "source_courtiers": [
+            "C5"
+          ],
+          "weight": 1,
+          "notes": "C5 deep-purple satin, thin violet-white pinstripes, pointed collar, black buttons, tucked in. Bare arms and shoulders. Closed front, so no visible bra.",
+          "allowed_patterns": [
+            "thin_violet_white_pinstripes"
+          ],
+          "details": [
+            "sleeveless",
+            "pointed collar",
+            "button front",
+            "tucked in"
+          ],
+          "incompatible_with": [
+            "f_visible_smooth_bra",
+            "f_visible_lace_bra"
+          ],
+          "is_empty": false
+        },
+        {
+          "id": "f_sheer_open_blouse",
+          "slot": "top",
+          "prompt": "semi-sheer {colour} {fabric} collared blouse, short puffed sleeves, unbuttoned to below the bust",
+          "allowed_colours": [
+            "ivory",
+            "white",
+            "black",
+            "burgundy",
+            "lilac"
+          ],
+          "fabrics": [
+            "semi_sheer_voile"
+          ],
+          "reveal": 3,
+          "source_courtiers": [
+            "C6"
+          ],
+          "weight": 1,
+          "notes": "C6 ivory-white, unbuttoned to below the bust so a bra and cleavage show. Pairs with a visible bra item.",
+          "details": [
+            "semi-sheer",
+            "collared",
+            "short puffed sleeves",
+            "unbuttoned to below the bust"
+          ],
+          "incompatible_with": [],
+          "is_empty": false,
+          "allowed_patterns": [
+            "solid"
+          ]
+        },
+        {
+          "id": "f_plunge_wrap_top",
+          "slot": "top",
+          "prompt": "sleeveless {colour} {fabric} top with a collar and a wrap front plunging to the midriff",
+          "allowed_colours": [
+            "sage",
+            "ivory",
+            "burgundy",
+            "deep_purple",
+            "navy",
+            "black",
+            "charcoal"
+          ],
+          "fabrics": [
+            "crushed_velvet",
+            "satin"
+          ],
+          "reveal": 3,
+          "source_courtiers": [
+            "C8"
+          ],
+          "weight": 1,
+          "notes": "C8 sage crushed velvet, collar, wrap plunging to the midriff, closed at the back. A black lace bra shows in the opening in the source. Satin is allowed as a fabric recombination because satin is in the female set (C5, C9), but crushed velvet is the source fabric and should be preferred.",
+          "fabric_weights": {
+            "crushed_velvet": 3,
+            "satin": 1
+          },
+          "details": [
+            "sleeveless",
+            "collar",
+            "wrap front",
+            "plunge to midriff",
+            "closed back"
+          ],
+          "incompatible_with": [],
+          "is_empty": false,
+          "allowed_patterns": [
+            "solid"
+          ]
+        }
+      ],
+      "neckwear": [
+        {
+          "id": "f_neckwear_none",
+          "slot": "neckwear",
+          "prompt": "",
+          "allowed_colours": [],
+          "fabrics": [],
+          "reveal": 0,
+          "source_courtiers": [
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9"
+          ],
+          "weight": 1,
+          "is_empty": true,
+          "notes": "No female neckwear was observed.",
+          "incompatible_with": [],
+          "allowed_patterns": [
+            "solid"
+          ]
+        }
+      ],
+      "bottom": [
+        {
+          "id": "f_pencil_miniskirt",
+          "slot": "bottom",
+          "prompt": "high-waisted {colour} {fabric} pencil miniskirt ending at upper thigh, panel seams, small front hem slit",
+          "allowed_colours": [
+            "black",
+            "ivory",
+            "white",
+            "charcoal",
+            "navy",
+            "burgundy",
+            "deep_purple",
+            "sage"
+          ],
+          "fabrics": [
+            "satin",
+            "crushed_velvet",
+            "suiting_wool"
+          ],
+          "reveal": 2,
+          "source_courtiers": [
+            "C5",
+            "C8"
+          ],
+          "weight": 2,
+          "notes": "C5 black, buttoned waistband, small front hem slit and a short back vent, a smooth formal cloth (read as satin or fine suiting from the sheen). C8 ivory crushed velvet with panel seams. Combined into one silhouette; fabrics cover both sources. suiting_wool is a judgement for the smoother C5 skirt, which was not named in v0.9.",
+          "fabric_weights": {
+            "satin": 1,
+            "crushed_velvet": 1,
+            "suiting_wool": 1
+          },
+          "details": [
+            "high-waisted",
+            "pencil",
+            "upper thigh length",
+            "small front hem slit"
+          ],
+          "incompatible_with": [],
+          "is_empty": false,
+          "allowed_patterns": [
+            "solid"
+          ]
+        },
+        {
+          "id": "f_sheer_slit_midi_skirt",
+          "slot": "bottom",
+          "prompt": "sheer {colour} {fabric} midi skirt, high-waisted, two high front slits to upper thigh, uneven hem",
+          "allowed_colours": [
+            "burgundy",
+            "black",
+            "navy",
+            "deep_purple",
+            "charcoal",
+            "ivory"
+          ],
+          "fabrics": [
+            "chiffon"
+          ],
+          "reveal": 3,
+          "source_courtiers": [
+            "C6"
+          ],
+          "weight": 1,
+          "notes": "C6 sheer burgundy chiffon, briefs visible through it front and back. Pair with f_show_through_briefs when reveal allows.",
+          "details": [
+            "sheer",
+            "high-waisted",
+            "midi",
+            "two high front slits",
+            "uneven hem"
+          ],
+          "incompatible_with": [],
+          "is_empty": false,
+          "allowed_patterns": [
+            "solid"
+          ]
+        }
+      ],
+      "one_piece": [
+        {
+          "id": "f_strapless_wrap_minidress",
+          "slot": "one_piece",
+          "prompt": "strapless {colour} {fabric} wrap minidress, sweetheart crossover bodice, fitted bodycon skirt, asymmetric hem, high slit on the left thigh, centre-back seam, bare shoulders and upper back, bodice held up by fit alone, wrap overlap at the slit can open",
+          "allowed_colours": [
+            "charcoal",
+            "black",
+            "navy",
+            "burgundy",
+            "deep_purple",
+            "ivory",
+            "sage"
+          ],
+          "fabrics": [
+            "matte_stretch",
+            "satin"
+          ],
+          "reveal": 3,
+          "source_courtiers": [
+            "C7"
+          ],
+          "weight": 1,
+          "notes": "C7 charcoal dress. Fabric in the source is unnamed; default to matte_stretch (see fabrics list). Satin allowed as recombination from C9/C5. The fail-prone construction (fit-only bodice, wrap overlap) is part of the garment type. Pairs naturally with f_no_underwear.",
+          "fabric_weights": {
+            "matte_stretch": 3,
+            "satin": 1
+          },
+          "details": [
+            "strapless",
+            "sweetheart crossover bodice",
+            "bodycon wrap",
+            "asymmetric hem",
+            "high left slit",
+            "centre-back seam"
+          ],
+          "incompatible_with": [
+            "f_visible_smooth_bra",
+            "f_visible_lace_bra"
+          ],
+          "is_empty": false,
+          "allowed_patterns": [
+            "solid"
+          ]
+        },
+        {
+          "id": "f_halter_dress",
+          "slot": "one_piece",
+          "prompt": "knee-length {colour} {fabric} halter dress, deep plunging V neckline, softly fitted skirt, open back bare to mid-back",
+          "allowed_colours": [
+            "ivory",
+            "white",
+            "black",
+            "navy",
+            "burgundy",
+            "charcoal",
+            "sage",
+            "deep_purple"
+          ],
+          "fabrics": [
+            "satin"
+          ],
+          "reveal": 2,
+          "source_courtiers": [
+            "C9"
+          ],
+          "weight": 1,
+          "notes": "C9 ivory satin. Pairs naturally with the shawl, opaque tights and ballet flats, but those are separate slots.",
+          "details": [
+            "knee-length",
+            "halter",
+            "deep plunging V",
+            "softly fitted skirt",
+            "open back to mid-back"
+          ],
+          "incompatible_with": [
+            "f_visible_smooth_bra",
+            "f_visible_lace_bra"
+          ],
+          "is_empty": false,
+          "allowed_patterns": [
+            "solid"
+          ]
+        },
+        {
+          "id": "f_one_piece_none",
+          "slot": "one_piece",
+          "prompt": "",
+          "allowed_colours": [],
+          "fabrics": [],
+          "reveal": 0,
+          "source_courtiers": [
+            "C5",
+            "C6",
+            "C8"
+          ],
+          "weight": 0,
+          "is_empty": true,
+          "notes": "Used when the silhouette is separates. Weight 0 because silhouette choice is handled first, not by rolling this item against the dresses.",
+          "incompatible_with": [],
+          "allowed_patterns": [
+            "solid"
+          ]
+        }
+      ],
+      "legwear": [
+        {
+          "id": "f_thigh_highs_plain_band",
+          "slot": "legwear",
+          "prompt": "sheer {colour} thigh-high stockings with wide plain bands, no garters",
+          "allowed_colours": [
+            "black",
+            "white"
+          ],
+          "fabrics": [
+            "sheer_hosiery"
+          ],
+          "reveal": 0,
+          "source_courtiers": [
+            "C6"
+          ],
+          "weight": 1,
+          "notes": "C6 black stockings, wide plain black bands, no garters and no lace tops.",
+          "details": [
+            "thigh-high",
+            "sheer",
+            "wide plain bands",
+            "no garters"
+          ],
+          "incompatible_with": [],
+          "is_empty": false,
+          "allowed_patterns": [
+            "solid"
+          ]
+        },
+        {
+          "id": "f_thigh_highs_with_garter_straps",
+          "slot": "legwear",
+          "prompt": "sheer {colour} thigh-high stockings held by {garter_colour} garter straps visible below the hem",
+          "allowed_colours": [
+            "black",
+            "white"
+          ],
+          "fabrics": [
+            "sheer_hosiery"
+          ],
+          "reveal": 1,
+          "source_courtiers": [
+            "C5"
+          ],
+          "weight": 1,
+          "notes": "C5 black stockings with purple garter straps, front and back, visible below the miniskirt hem. garter_colour is a second colour pick from allowed_garter_colours, defaulting to deep_purple as in the source, and may match the top or shoes.",
+          "allowed_garter_colours": [
+            "deep_purple",
+            "black",
+            "burgundy",
+            "navy",
+            "ivory"
+          ],
+          "default_garter_colour": "deep_purple",
+          "prompt_placeholders": [
+            "colour",
+            "garter_colour"
+          ],
+          "details": [
+            "thigh-high",
+            "sheer",
+            "visible garter straps"
+          ],
+          "incompatible_with": [],
+          "is_empty": false,
+          "allowed_patterns": [
+            "solid"
+          ]
+        },
+        {
+          "id": "f_lace_top_thigh_highs",
+          "slot": "legwear",
+          "prompt": "sheer {colour} lace-topped thigh-high stockings, stay-ups, no garter belt",
+          "allowed_colours": [
+            "black",
+            "white"
+          ],
+          "fabrics": [
+            "sheer_hosiery",
+            "lace"
+          ],
+          "reveal": 0,
+          "source_courtiers": [
+            "C7"
+          ],
+          "weight": 1,
+          "notes": "C7 black lace-top stay-ups. The lace band can show through a slit. No garters.",
+          "details": [
+            "thigh-high",
+            "sheer",
+            "lace tops",
+            "stay-ups",
+            "no garters"
+          ],
+          "incompatible_with": [],
+          "is_empty": false,
+          "allowed_patterns": [
+            "solid"
+          ]
+        },
+        {
+          "id": "f_lace_top_thigh_highs_with_garter_bands",
+          "slot": "legwear",
+          "prompt": "sheer {colour} lace-topped thigh-high stockings, black lace thigh bands above the stocking tops, black garter straps, small gold clips",
+          "allowed_colours": [
+            "white",
+            "black"
+          ],
+          "fabrics": [
+            "sheer_hosiery",
+            "lace"
+          ],
+          "reveal": 1,
+          "source_courtiers": [
+            "C8"
+          ],
+          "weight": 1,
+          "notes": "C8 white lace-top stockings with a distinctive second layer: black lace bands sit above the white lace tops, short black straps, small gold clips. The black bands and gold clips stay as construction (not recoloured) so the type remains the one observed on C8. Colour applies to the stocking itself.",
+          "details": [
+            "thigh-high",
+            "sheer",
+            "lace tops",
+            "black lace thigh bands",
+            "black garter straps",
+            "gold clips"
+          ],
+          "incompatible_with": [],
+          "is_empty": false,
+          "allowed_patterns": [
+            "solid"
+          ]
+        },
+        {
+          "id": "f_opaque_tights",
+          "slot": "legwear",
+          "prompt": "opaque {colour} tights",
+          "allowed_colours": [
+            "white",
+            "black"
+          ],
+          "fabrics": [
+            "opaque_hosiery"
+          ],
+          "reveal": 0,
+          "source_courtiers": [
+            "C9"
+          ],
+          "weight": 1,
+          "notes": "C9 opaque white tights. Black allowed for recombination.",
+          "details": [
+            "opaque tights"
+          ],
+          "incompatible_with": [],
+          "is_empty": false,
+          "allowed_patterns": [
+            "solid"
+          ]
+        },
+        {
+          "id": "f_legwear_bare",
+          "slot": "legwear",
+          "prompt": "bare legs",
+          "allowed_colours": [],
+          "fabrics": [],
+          "reveal": 0,
+          "source_courtiers": [],
+          "weight": 0.15,
+          "is_empty": true,
+          "notes": "Empty option. No source courtier is bare-legged, so the weight is very low. Included as a structural empty, not as a new garment.",
+          "incompatible_with": [],
+          "allowed_patterns": [
+            "solid"
+          ]
+        }
+      ],
+      "underwear_visibility": [
+        {
+          "id": "f_visible_smooth_bra",
+          "slot": "underwear_visibility",
+          "prompt": "{colour} smooth bra visible in the open neckline",
+          "allowed_colours": [
+            "black",
+            "ivory",
+            "white",
+            "burgundy"
+          ],
+          "fabrics": [
+            "cloth",
+            "satin"
+          ],
+          "reveal": 3,
+          "source_courtiers": [
+            "C6"
+          ],
+          "weight": 1,
+          "notes": "C6 black bra, read from the sheet as a smooth cupped bra, not lace. Requires an opening top (open blouse or plunge wrap).",
+          "incompatible_with": [
+            "f_sleeveless_pinstripe_blouse",
+            "f_strapless_wrap_minidress",
+            "f_halter_dress",
+            "f_no_underwear"
+          ],
+          "is_empty": false,
+          "allowed_patterns": [
+            "solid"
+          ]
+        },
+        {
+          "id": "f_visible_lace_bra",
+          "slot": "underwear_visibility",
+          "prompt": "{colour} lace bra visible in the open neckline",
+          "allowed_colours": [
+            "black",
+            "ivory",
+            "white",
+            "burgundy"
+          ],
+          "fabrics": [
+            "lace"
+          ],
+          "reveal": 3,
+          "source_courtiers": [
+            "C8"
+          ],
+          "weight": 1,
+          "notes": "C8 black lace bra showing in the plunge. Requires an opening top.",
+          "incompatible_with": [
+            "f_sleeveless_pinstripe_blouse",
+            "f_strapless_wrap_minidress",
+            "f_halter_dress",
+            "f_no_underwear"
+          ],
+          "is_empty": false,
+          "allowed_patterns": [
+            "solid"
+          ]
+        },
+        {
+          "id": "f_show_through_briefs",
+          "slot": "underwear_visibility",
+          "prompt": "{colour} briefs showing through the sheer skirt, front and back",
+          "allowed_colours": [
+            "dark_burgundy",
+            "black",
+            "burgundy",
+            "navy"
+          ],
+          "fabrics": [
+            "cloth",
+            "lace"
+          ],
+          "reveal": 3,
+          "source_courtiers": [
+            "C6"
+          ],
+          "weight": 1,
+          "notes": "C6 dark burgundy briefs, slightly patterned through the chiffon. Requires the sheer midi skirt. Fabric is not clearly named; cloth is the default, lace is a soft reading of the pattern showing through and is optional.",
+          "incompatible_with": [
+            "f_pencil_miniskirt",
+            "f_strapless_wrap_minidress",
+            "f_halter_dress",
+            "f_no_underwear"
+          ],
+          "is_empty": false,
+          "allowed_patterns": [
+            "solid"
+          ]
+        },
+        {
+          "id": "f_underwear_none_visible",
+          "slot": "underwear_visibility",
+          "prompt": "",
+          "allowed_colours": [],
+          "fabrics": [],
+          "reveal": 0,
+          "source_courtiers": [
+            "C5",
+            "C9"
+          ],
+          "weight": 2,
+          "is_empty": true,
+          "notes": "C5 and C9 show no underwear. This is 'not visible', not the same as wearing none.",
+          "incompatible_with": [],
+          "allowed_patterns": [
+            "solid"
+          ]
+        },
+        {
+          "id": "f_no_underwear",
+          "slot": "underwear_visibility",
+          "prompt": "no underwear",
+          "allowed_colours": [],
+          "fabrics": [],
+          "reveal": 3,
+          "source_courtiers": [
+            "C7"
+          ],
+          "weight": 1,
+          "notes": "C7 canon (Faron, 2026-11-29 13:13 CST): no underwear under the dress, only the lace-top stockings. Prefer this with f_strapless_wrap_minidress. Incompatible with visible bra or show-through briefs.",
+          "incompatible_with": [
+            "f_visible_smooth_bra",
+            "f_visible_lace_bra",
+            "f_show_through_briefs"
+          ],
+          "is_empty": false,
+          "allowed_patterns": [
+            "solid"
+          ]
+        }
+      ],
+      "footwear": [
+        {
+          "id": "f_patent_stiletto_pumps",
+          "slot": "footwear",
+          "prompt": "{colour} patent stiletto pumps, pointed toe, high heel",
+          "allowed_colours": [
+            "deep_purple",
+            "black",
+            "ivory",
+            "white",
+            "burgundy",
+            "navy"
+          ],
+          "fabrics": [
+            "patent_leather"
+          ],
+          "reveal": 0,
+          "source_courtiers": [
+            "C5",
+            "C7"
+          ],
+          "weight": 2,
+          "notes": "C5 deep-purple patent stilettos; C7 black patent stilettos. High, skinny heel, pointed toe.",
+          "details": [
+            "patent",
+            "stiletto",
+            "pointed toe",
+            "high heel"
+          ],
+          "incompatible_with": [],
+          "is_empty": false,
+          "allowed_patterns": [
+            "solid"
+          ]
+        },
+        {
+          "id": "f_patent_court_pumps",
+          "slot": "footwear",
+          "prompt": "{colour} patent court pumps, mid heel",
+          "allowed_colours": [
+            "black",
+            "ivory",
+            "white",
+            "deep_purple",
+            "burgundy",
+            "navy"
+          ],
+          "fabrics": [
+            "patent_leather"
+          ],
+          "reveal": 0,
+          "source_courtiers": [
+            "C6"
+          ],
+          "weight": 1,
+          "notes": "C6 black patent pumps. The heel is a modest court heel, lower and less skinny than the C5/C7/C8 stilettos, so this is kept as a separate type.",
+          "details": [
+            "patent",
+            "court pump",
+            "mid heel"
+          ],
+          "incompatible_with": [],
+          "is_empty": false,
+          "allowed_patterns": [
+            "solid"
+          ]
+        },
+        {
+          "id": "f_ankle_strap_stiletto_pumps",
+          "slot": "footwear",
+          "prompt": "{colour} ankle-strap stiletto pumps",
+          "allowed_colours": [
+            "ivory",
+            "white",
+            "black",
+            "burgundy",
+            "navy",
+            "deep_purple"
+          ],
+          "fabrics": [
+            "leather",
+            "patent_leather"
+          ],
+          "reveal": 0,
+          "source_courtiers": [
+            "C8"
+          ],
+          "weight": 1,
+          "notes": "C8 ivory ankle-strap stilettos, thin strap, light tan sole edge. Leather in the source (not obviously patent). patent_leather allowed as recombination from the other pumps.",
+          "fabric_weights": {
+            "leather": 3,
+            "patent_leather": 1
+          },
+          "details": [
+            "ankle strap",
+            "stiletto"
+          ],
+          "incompatible_with": [],
+          "is_empty": false,
+          "allowed_patterns": [
+            "solid"
+          ]
+        },
+        {
+          "id": "f_ballet_flats_bow",
+          "slot": "footwear",
+          "prompt": "{colour} ballet flats with small bows and low tan heels",
+          "allowed_colours": [
+            "white",
+            "ivory",
+            "black",
+            "navy"
+          ],
+          "fabrics": [
+            "leather"
+          ],
+          "reveal": 0,
+          "source_courtiers": [
+            "C9"
+          ],
+          "weight": 1,
+          "notes": "C9 white ballet flats, small bows, low tan heels. The tan heel is construction (always tan), as in the source.",
+          "details": [
+            "ballet flats",
+            "small bows",
+            "low tan heels"
+          ],
+          "incompatible_with": [],
+          "is_empty": false,
+          "allowed_patterns": [
+            "solid"
+          ]
+        }
+      ],
+      "accessories": [
+        {
+          "id": "f_shawl",
+          "slot": "accessories",
+          "prompt": "{colour} {fabric} shawl, draped low off the shoulders around the upper arms, falling to the hem at the back",
+          "allowed_colours": [
+            "navy",
+            "black",
+            "ivory",
+            "burgundy",
+            "charcoal",
+            "deep_purple"
+          ],
+          "fabrics": [
+            "heavy_wool"
+          ],
+          "reveal": 0,
+          "source_courtiers": [
+            "C9"
+          ],
+          "weight": 1,
+          "include_chance": 0.2,
+          "notes": "C9 navy wool shawl, unpinned, draped low off the shoulders. Observed with the halter dress; may be recombined with other female silhouettes.",
+          "details": [
+            "heavy shawl",
+            "draped off the shoulders",
+            "unpinned",
+            "falls to the hem at the back"
+          ],
+          "incompatible_with": [],
+          "is_empty": false,
+          "allowed_patterns": [
+            "solid"
+          ]
+        }
+      ]
+    }
+  },
+  "presets": [
+    {
+      "id": "C1",
+      "name": "Lord Aurelian Fairweather",
+      "sex": "male",
+      "reveal": 0,
+      "slots": {
+        "outerwear": {
+          "id": "m_frock_coat",
+          "colour": "ivory",
+          "fabric": "suiting_wool"
+        },
+        "top": {
+          "id": "m_closed_collar_shirt",
+          "colour": "black",
+          "fabric": "shirting"
+        },
+        "neckwear": {
+          "id": "m_neckwear_none"
+        },
+        "bottom": {
+          "id": "m_flat_front_trousers",
+          "colour": "ivory",
+          "fabric": "suiting_wool"
+        },
+        "one_piece": {
+          "id": "m_one_piece_none"
+        },
+        "legwear": {
+          "id": "m_legwear_none"
+        },
+        "underwear_visibility": [
+          {
+            "id": "m_underwear_none_visible"
+          }
+        ],
+        "footwear": {
+          "id": "m_laceup_oxfords",
+          "colour": "black",
+          "fabric": "leather"
+        },
+        "accessories": [
+          {
+            "id": "m_pocket_square",
+            "colour": "black",
+            "fabric": "cloth"
+          }
+        ]
+      },
+      "prompt": "man, formal hall courtier, knee-length ivory suiting wool frock coat, single-breasted, notch lapels, flap pockets, centre back vent, worn open, black pocket square in the breast pocket, black fine shirting collared button-up shirt, buttoned to the collar, tucked in, cuffs showing at the wrists, ivory suiting wool flat-front trousers, creased, black leather lace-up oxfords",
+      "notes": "Ivory frock-coat suit, no tie, no belt visible, no waistcoat, no jewellery. Fully covered."
+    },
+    {
+      "id": "C2",
+      "name": "Lord Ptolemy Rusk",
+      "sex": "male",
+      "reveal": 0,
+      "slots": {
+        "outerwear": {
+          "id": "m_frock_coat",
+          "colour": "black",
+          "fabric": "suiting_wool"
+        },
+        "top": {
+          "id": "m_contrast_collar_striped_shirt",
+          "colour": "lilac",
+          "fabric": "shirting"
+        },
+        "neckwear": {
+          "id": "m_bow_tie",
+          "colour": "black",
+          "fabric": "cloth"
+        },
+        "bottom": {
+          "id": "m_flat_front_trousers",
+          "colour": "black",
+          "fabric": "suiting_wool"
+        },
+        "one_piece": {
+          "id": "m_one_piece_none"
+        },
+        "legwear": {
+          "id": "m_legwear_none"
+        },
+        "underwear_visibility": [
+          {
+            "id": "m_underwear_none_visible"
+          }
+        ],
+        "footwear": {
+          "id": "m_laceup_oxfords",
+          "colour": "black",
+          "fabric": "leather"
+        },
+        "accessories": [
+          {
+            "id": "m_belt",
+            "colour": "black",
+            "fabric": "leather"
+          }
+        ]
+      },
+      "prompt": "man, formal hall courtier, knee-length black suiting wool frock coat, single-breasted, notch lapels, flap pockets, centre back vent, worn open, lilac fine shirting shirt with fine white vertical stripes, white collar and white cuffs, buttoned, tucked in, black bow tie, black suiting wool flat-front trousers, creased, black leather belt, black leather lace-up oxfords",
+      "notes": "No pocket square, no waistcoat, no jewellery. Fully covered."
+    },
+    {
+      "id": "C3",
+      "name": "Lord Idris Kalvane",
+      "sex": "male",
+      "reveal": 1,
+      "slots": {
+        "outerwear": {
+          "id": "m_blazer",
+          "colour": "ivory",
+          "fabric": "suiting_wool"
+        },
+        "top": {
+          "id": "m_open_collar_pinstripe_shirt",
+          "colour": "burgundy",
+          "fabric": "shirting"
+        },
+        "neckwear": {
+          "id": "m_neckwear_none"
+        },
+        "bottom": {
+          "id": "m_slim_flat_front_trousers",
+          "colour": "black",
+          "fabric": "suiting_wool"
+        },
+        "one_piece": {
+          "id": "m_one_piece_none"
+        },
+        "legwear": {
+          "id": "m_legwear_none"
+        },
+        "underwear_visibility": [
+          {
+            "id": "m_underwear_none_visible"
+          }
+        ],
+        "footwear": {
+          "id": "m_laceup_oxfords",
+          "colour": "black",
+          "fabric": "leather"
+        },
+        "accessories": [
+          {
+            "id": "m_belt",
+            "colour": "black",
+            "fabric": "leather"
+          }
+        ]
+      },
+      "prompt": "man, formal hall courtier, hip-length ivory suiting wool single-breasted blazer, notch lapels, two black buttons, flap pockets, four-button cuffs, worn open, burgundy fine shirting shirt with fine pale pinstripes, collar open and unbuttoned at the throat, cuffs showing at the wrists, tucked in, slim black suiting wool flat-front trousers, creased, black leather belt, black leather lace-up oxfords",
+      "notes": "A little bare throat. No tie, no pocket square, no jewellery. The v0.9 line calls the jacket white; the sheet is a warm ivory, recorded here as ivory."
+    },
+    {
+      "id": "C4",
+      "name": "Lord Bartholomew Crane",
+      "sex": "male",
+      "reveal": 0,
+      "slots": {
+        "outerwear": {
+          "id": "m_suit_jacket",
+          "colour": "white",
+          "fabric": "suiting_wool"
+        },
+        "top": {
+          "id": "m_closed_collar_shirt",
+          "colour": "dove_grey",
+          "fabric": "shirting"
+        },
+        "neckwear": {
+          "id": "m_neckwear_none"
+        },
+        "bottom": {
+          "id": "m_flat_front_trousers",
+          "colour": "white",
+          "fabric": "suiting_wool"
+        },
+        "one_piece": {
+          "id": "m_one_piece_none"
+        },
+        "legwear": {
+          "id": "m_legwear_none"
+        },
+        "underwear_visibility": [
+          {
+            "id": "m_underwear_none_visible"
+          }
+        ],
+        "footwear": {
+          "id": "m_laceup_oxfords",
+          "colour": "white",
+          "fabric": "leather",
+          "colour_extras": "brown soles"
+        },
+        "accessories": [
+          {
+            "id": "m_belt",
+            "colour": "white",
+            "fabric": "leather",
+            "colour_extras": "plain silver buckle"
+          }
+        ]
+      },
+      "prompt": "man, formal hall courtier, hip-length white suiting wool single-breasted suit jacket, notch lapels, two matching buttons, breast pocket, flap pockets, worn open, dove grey fine shirting collared button-up shirt, buttoned to the collar, tucked in, cuffs showing at the wrists, white suiting wool flat-front trousers, creased, white leather belt, plain silver buckle, white leather lace-up oxfords, brown soles",
+      "notes": "The shirt is snug over the belly in the source, which is a body note for this character, not a garment-type rule. No tie, no pocket square, no jewellery. Fully covered. Jacket colour is the brighter white, not the warmer C1 ivory."
+    },
+    {
+      "id": "C5",
+      "name": "Lady Ottoline Marchbank",
+      "sex": "female",
+      "reveal": 2,
+      "slots": {
+        "outerwear": {
+          "id": "f_outerwear_none"
+        },
+        "top": {
+          "id": "f_sleeveless_pinstripe_blouse",
+          "colour": "deep_purple",
+          "fabric": "satin"
+        },
+        "neckwear": {
+          "id": "f_neckwear_none"
+        },
+        "bottom": {
+          "id": "f_pencil_miniskirt",
+          "colour": "black",
+          "fabric": "satin"
+        },
+        "one_piece": {
+          "id": "f_one_piece_none"
+        },
+        "legwear": {
+          "id": "f_thigh_highs_with_garter_straps",
+          "colour": "black",
+          "fabric": "sheer_hosiery",
+          "garter_colour": "deep_purple"
+        },
+        "underwear_visibility": [
+          {
+            "id": "f_underwear_none_visible"
+          }
+        ],
+        "footwear": {
+          "id": "f_patent_stiletto_pumps",
+          "colour": "deep_purple",
+          "fabric": "patent_leather"
+        },
+        "accessories": []
+      },
+      "prompt": "woman, formal hall courtier, sleeveless deep purple satin blouse with thin violet-white vertical pinstripes, pointed collar, dark-button front, tucked in, high-waisted black satin pencil miniskirt ending at upper thigh, panel seams, small front hem slit, sheer black thigh-high stockings held by deep purple garter straps visible below the hem, deep purple patent stiletto pumps, pointed toe, high heel",
+      "notes": "Bare arms and shoulders, bare upper thighs between hem and stocking tops. No jewellery. Underwear not visible. Skirt fabric is unnamed in v0.9; preset uses satin from the visible sheen, matching the blouse."
+    },
+    {
+      "id": "C6",
+      "name": "Lady Tavita Ormond",
+      "sex": "female",
+      "reveal": 3,
+      "slots": {
+        "outerwear": {
+          "id": "f_outerwear_none"
+        },
+        "top": {
+          "id": "f_sheer_open_blouse",
+          "colour": "ivory",
+          "fabric": "semi_sheer_voile"
+        },
+        "neckwear": {
+          "id": "f_neckwear_none"
+        },
+        "bottom": {
+          "id": "f_sheer_slit_midi_skirt",
+          "colour": "burgundy",
+          "fabric": "chiffon"
+        },
+        "one_piece": {
+          "id": "f_one_piece_none"
+        },
+        "legwear": {
+          "id": "f_thigh_highs_plain_band",
+          "colour": "black",
+          "fabric": "sheer_hosiery"
+        },
+        "underwear_visibility": [
+          {
+            "id": "f_visible_smooth_bra",
+            "colour": "black",
+            "fabric": "satin"
+          },
+          {
+            "id": "f_show_through_briefs",
+            "colour": "dark_burgundy",
+            "fabric": "cloth"
+          }
+        ],
+        "footwear": {
+          "id": "f_patent_court_pumps",
+          "colour": "black",
+          "fabric": "patent_leather"
+        },
+        "accessories": []
+      },
+      "prompt": "woman, formal hall courtier, semi-sheer ivory voile collared blouse, short puffed sleeves, unbuttoned to below the bust, black smooth bra visible in the open neckline, sheer burgundy chiffon midi skirt, high-waisted, two high front slits to upper thigh, uneven hem, dark burgundy briefs showing through the sheer skirt, front and back, sheer black thigh-high stockings with wide plain bands, no garters, black patent court pumps, mid heel",
+      "notes": "Very revealing. Blouse colour recorded as ivory (the sheet is a warm off-white, not a cold white). Bra read as smooth, not lace."
+    },
+    {
+      "id": "C7",
+      "name": "Lady Genevra Dunmore",
+      "sex": "female",
+      "reveal": 3,
+      "slots": {
+        "outerwear": {
+          "id": "f_outerwear_none"
+        },
+        "top": null,
+        "neckwear": {
+          "id": "f_neckwear_none"
+        },
+        "bottom": null,
+        "one_piece": {
+          "id": "f_strapless_wrap_minidress",
+          "colour": "charcoal",
+          "fabric": "matte_stretch"
+        },
+        "legwear": {
+          "id": "f_lace_top_thigh_highs",
+          "colour": "black",
+          "fabric": "sheer_hosiery"
+        },
+        "underwear_visibility": [
+          {
+            "id": "f_no_underwear"
+          }
+        ],
+        "footwear": {
+          "id": "f_patent_stiletto_pumps",
+          "colour": "black",
+          "fabric": "patent_leather"
+        },
+        "accessories": []
+      },
+      "prompt": "woman, formal hall courtier, strapless charcoal matte stretch wrap minidress, sweetheart crossover bodice, fitted bodycon skirt, asymmetric hem, high slit on the left thigh, centre-back seam, bare shoulders and upper back, bodice held up by fit alone, wrap overlap at the slit can open, no underwear, sheer black lace-topped thigh-high stockings, stay-ups, no garter belt, black patent stiletto pumps, pointed toe, high heel",
+      "notes": "Canon: no underwear, only the lace-top stockings (Faron, 2026-11-29 13:13 CST). Very revealing: strapless, deep cleavage, short hem, high slit. Dress fabric is a judgement (matte stretch); v0.9 does not name it."
+    },
+    {
+      "id": "C8",
+      "name": "Lady Safiya Rennick",
+      "sex": "female",
+      "reveal": 3,
+      "slots": {
+        "outerwear": {
+          "id": "f_outerwear_none"
+        },
+        "top": {
+          "id": "f_plunge_wrap_top",
+          "colour": "sage",
+          "fabric": "crushed_velvet"
+        },
+        "neckwear": {
+          "id": "f_neckwear_none"
+        },
+        "bottom": {
+          "id": "f_pencil_miniskirt",
+          "colour": "ivory",
+          "fabric": "crushed_velvet"
+        },
+        "one_piece": {
+          "id": "f_one_piece_none"
+        },
+        "legwear": {
+          "id": "f_lace_top_thigh_highs_with_garter_bands",
+          "colour": "white",
+          "fabric": "sheer_hosiery"
+        },
+        "underwear_visibility": [
+          {
+            "id": "f_visible_lace_bra",
+            "colour": "black",
+            "fabric": "lace"
+          }
+        ],
+        "footwear": {
+          "id": "f_ankle_strap_stiletto_pumps",
+          "colour": "ivory",
+          "fabric": "leather"
+        },
+        "accessories": []
+      },
+      "prompt": "woman, formal hall courtier, sleeveless sage crushed velvet top with a collar and a wrap front plunging to the midriff, black lace bra visible in the open neckline, high-waisted ivory crushed velvet pencil miniskirt ending at upper thigh, panel seams, small front hem slit, sheer white lace-topped thigh-high stockings, black lace thigh bands above the stocking tops, black garter straps, small gold clips, ivory ankle-strap stiletto pumps",
+      "notes": "Very revealing: plunging neckline, visible bra, short hem. No jewellery."
+    },
+    {
+      "id": "C9",
+      "name": "Dowager Lady Clementine Harrowgate",
+      "sex": "female",
+      "reveal": 2,
+      "slots": {
+        "outerwear": {
+          "id": "f_outerwear_none"
+        },
+        "top": null,
+        "neckwear": {
+          "id": "f_neckwear_none"
+        },
+        "bottom": null,
+        "one_piece": {
+          "id": "f_halter_dress",
+          "colour": "ivory",
+          "fabric": "satin"
+        },
+        "legwear": {
+          "id": "f_opaque_tights",
+          "colour": "white",
+          "fabric": "opaque_hosiery"
+        },
+        "underwear_visibility": [
+          {
+            "id": "f_underwear_none_visible"
+          }
+        ],
+        "footwear": {
+          "id": "f_ballet_flats_bow",
+          "colour": "white",
+          "fabric": "leather"
+        },
+        "accessories": [
+          {
+            "id": "f_shawl",
+            "colour": "navy",
+            "fabric": "heavy_wool"
+          }
+        ]
+      },
+      "prompt": "woman, formal hall courtier, knee-length ivory satin halter dress, deep plunging V neckline, softly fitted skirt, open back bare to mid-back, navy heavy wool shawl, draped low off the shoulders around the upper arms, falling to the hem at the back, opaque white tights, white ballet flats with small bows and low tan heels",
+      "notes": "Revealing at the neckline and back. No jewellery. Underwear not visible."
+    }
+  ],
+  "weighting": {
+    "notes": "Relative weights, drawn from how often each type appears on the nine courtiers. Unobserved empty options are kept low, not zero, except where a slot is structurally always empty for that sex.",
+    "male": {
+      "outerwear": {
+        "m_frock_coat": 2,
+        "m_blazer": 1,
+        "m_suit_jacket": 1,
+        "m_outerwear_none": 0.4
+      },
+      "top": {
+        "m_closed_collar_shirt": 2,
+        "m_contrast_collar_striped_shirt": 1,
+        "m_open_collar_pinstripe_shirt": 1
+      },
+      "neckwear": {
+        "m_bow_tie": 1,
+        "m_neckwear_none": 3
+      },
+      "bottom": {
+        "m_flat_front_trousers": 3,
+        "m_slim_flat_front_trousers": 1
+      },
+      "one_piece": {
+        "m_one_piece_none": 1
+      },
+      "legwear": {
+        "m_legwear_none": 1
+      },
+      "underwear_visibility": {
+        "m_underwear_none_visible": 1
+      },
+      "footwear": {
+        "m_laceup_oxfords": 1
+      },
+      "footwear_colour": {
+        "black": 3,
+        "white": 1
+      },
+      "accessories_include_chance": {
+        "m_pocket_square": 0.25,
+        "m_belt": 0.75
+      }
+    },
+    "female": {
+      "silhouette": {
+        "separates": 3,
+        "one_piece": 2,
+        "notes": "C5, C6, C8 are separates; C7, C9 are one-piece. Pick this first."
+      },
+      "outerwear": {
+        "f_outerwear_none": 1
+      },
+      "top": {
+        "f_sleeveless_pinstripe_blouse": 1,
+        "f_sheer_open_blouse": 1,
+        "f_plunge_wrap_top": 1
+      },
+      "neckwear": {
+        "f_neckwear_none": 1
+      },
+      "bottom": {
+        "f_pencil_miniskirt": 2,
+        "f_sheer_slit_midi_skirt": 1
+      },
+      "one_piece": {
+        "f_strapless_wrap_minidress": 1,
+        "f_halter_dress": 1,
+        "f_one_piece_none": 0
+      },
+      "legwear": {
+        "f_thigh_highs_plain_band": 1,
+        "f_thigh_highs_with_garter_straps": 1,
+        "f_lace_top_thigh_highs": 1,
+        "f_lace_top_thigh_highs_with_garter_bands": 1,
+        "f_opaque_tights": 1,
+        "f_legwear_bare": 0.15
+      },
+      "underwear_visibility": {
+        "notes": "Roll visible items only when the opening-top / sheer-skirt rules allow. no_underwear is at home on the wrap minidress.",
+        "f_visible_smooth_bra": 1,
+        "f_visible_lace_bra": 1,
+        "f_show_through_briefs": 1,
+        "f_underwear_none_visible": 2,
+        "f_no_underwear": 1
+      },
+      "footwear": {
+        "f_patent_stiletto_pumps": 2,
+        "f_patent_court_pumps": 1,
+        "f_ankle_strap_stiletto_pumps": 1,
+        "f_ballet_flats_bow": 1
+      },
+      "accessories_include_chance": {
+        "f_shawl": 0.2
+      },
+      "reveal_note": "Every source woman lands at reveal 2 or 3. The female pools cannot assemble a fully covered (reveal 0-1) outfit without inventing a new modest garment, so a requested female reveal max of 0 or 1 should fail clearly rather than invent a type."
+    }
+  }
+}
