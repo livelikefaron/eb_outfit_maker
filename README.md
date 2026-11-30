@@ -39,6 +39,7 @@ that directory and do not assume the name `comfy_hall_npc_outfits`.
 |---|---|---|---|
 | seed | INT | 0 | Deterministic. Same seed + inputs = same outfit. |
 | sex | male / female / random | random | Random picks per seed among the sexes that can satisfy the other inputs. |
+| sex_override | STRING socket | unconnected | Wire input (`forceInput`, no widget). If connected and non-blank after trim and lowercase, overrides `sex`. Accepted: `male`, `female`, `random`, and the aliases `m`, `f`, `man`, `woman`, `men`, `women`. Anything else raises an error listing those values. Blank or unconnected keeps the dropdown. The sex actually used is `outfit_json`'s `sex` (`random` resolves to `male` or `female` for that seed). |
 | reveal_min / reveal_max | INT 0–3 | 0 / 3 | Outfit reveal = max reveal of chosen items. Male pool spans 0–1, female 2–3. Female reveal_max 0–1 raises an error (no modest garment is invented). |
 | exclude_presets | BOOLEAN | on | Never output a C1–C9 duplicate (see below). Off allows presets (e.g. reproduce a courtier with locks). |
 | palette_lock | STRING | "" | Comma list of palette colours, e.g. `black, ivory, burgundy`. Every chosen colour (incl. garter colour) must be in it. Items with no remaining colour are skipped; contrast-collar shirt needs `white`. |
@@ -50,6 +51,8 @@ that directory and do not assume the name `comfy_hall_npc_outfits`.
 | lock_accessories | STRING | "" | Exact set, e.g. `m_belt:black`, or `none` for no accessories. |
 
 Locks still honour incompatibilities and the one-piece/separates mutex; impossible combinations raise a clear error.
+
+Drive `sex_override` from a list: put `female`, `male`, `random` (or the aliases above) in a **Hall String Set (10)**, chain it to **Hall String Set Picker**, and wire the picker's `selected` output to `sex_override`. The picker's `index` (the incrementing Int, or `index` 0, 1, 2 for those three entries) chooses the string. A blank selected string leaves the `sex` dropdown in charge.
 
 ### Outputs
 

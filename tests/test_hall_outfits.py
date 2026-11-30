@@ -341,6 +341,54 @@ def test_palette_lock():
     _count("palette_lock_cases", n)
 
 
+def test_sex_override():
+    import nodes
+    node = nodes.HallNPCOutfitGenerator()
+    it = nodes.HallNPCOutfitGenerator.INPUT_TYPES()
+    spec = it["optional"]["sex_override"]
+    assert spec[0] == "STRING" and spec[1].get("forceInput") is True
+    assert it["required"]["sex"][0] == ["random", "male", "female"]
+    assert it["required"]["sex"][1]["default"] == "random"
+    aliases = {
+        "male": ["male", "m", "man", "men", "MALE", " Man "],
+        "female": ["female", "f", "woman", "women", "Female", " WOMEN "],
+        "random": ["random", " Random "],
+    }
+    n = 0
+    for seed in (0, 1, 7, 42):
+        for sex, forms in aliases.items():
+            dropdown = node.generate(seed, sex, 0, 3, True)
+            parsed = json.loads(dropdown[2])
+            assert parsed["sex"] in ("male", "female")
+            if sex != "random":
+                assert parsed["sex"] == sex
+            for form in forms:
+                got = node.generate(seed, "female" if sex != "female" else "male", 0, 3, True,
+                                    sex_override=form)
+                assert got == dropdown, (seed, sex, form)
+                assert json.loads(got[2])["sex"] == parsed["sex"]
+                n += 1
+            # Same seed and same resolved sex as the dropdown, including when the socket repeats it.
+            assert node.generate(seed, sex, 0, 3, True, sex_override=sex) == dropdown
+            n += 1
+        # Unconnected and blank keep the dropdown, whichever sex it is.
+        for sex in ("male", "female", "random"):
+            dropdown = node.generate(seed, sex, 0, 3, True)
+            for blank in (None, "", "   ", "\n\t"):
+                assert node.generate(seed, sex, 0, 3, True, sex_override=blank) == dropdown
+                n += 1
+    for bad in ("child", "boy", "other", "malee", "none", "0"):
+        try:
+            node.generate(0, "male", 0, 3, True, sex_override=bad)
+            raise AssertionError(f"expected error for {bad!r}")
+        except OutfitError as e:
+            msg = str(e)
+            assert bad in msg, msg
+            assert "accepted values: male, female, random, m, f, man, woman, men, women" in msg, msg
+            n += 1
+    _count("sex_override_cases", n)
+
+
 def test_node_wrapper():
     import nodes
     node = nodes.HallNPCOutfitGenerator()
