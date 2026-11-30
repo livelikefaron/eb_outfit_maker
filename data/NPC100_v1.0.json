@@ -1,0 +1,2516 @@
+{
+ "project": "Eternal Bloom",
+ "set": "NPC100",
+ "version": "1.0",
+ "created": "2026-11-30",
+ "source_roster": "NPC_ROSTER_v0.2.json md5 818d27c467191b3e3ca66ebb0131df0c",
+ "overrides": [
+  "NPC048 look (Faron 2026-11-30)"
+ ],
+ "image_paths_relative_to": "ComfyUI input/ (copy generic_npc_dolls/ there) or set image_root",
+ "count": 100,
+ "npcs": [
+  {
+   "id": "NPC001",
+   "first_name": "Edric",
+   "sex": "male",
+   "age": 43,
+   "height_cm": 191,
+   "height_ft": "6'3\"",
+   "body_type": "broad shoulders, thick heavy torso",
+   "bust": null,
+   "appearance": {
+    "hair": "golden blonde hair, buzz cut",
+    "eyes": "amber",
+    "skin": "fair skin",
+    "features": [
+     "thick eyebrows",
+     "fine wrinkles at the corners of the eyes"
+    ]
+   },
+   "pubic_hair": "trimmed pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 43 years old, broad shoulders, thick heavy torso, golden blonde hair, buzz cut, amber eyes, fair skin, thick eyebrows, fine wrinkles at the corners of the eyes",
+   "front_image": "generic_npc_dolls/Edric_NPC001/NPC001_Edric_front_nude.png",
+   "back_image": "generic_npc_dolls/Edric_NPC001/NPC001_Edric_back_nude.png"
+  },
+  {
+   "id": "NPC002",
+   "first_name": "Nadine",
+   "sex": "female",
+   "age": 52,
+   "height_cm": 158,
+   "height_ft": "5'2\"",
+   "body_type": "athletic build",
+   "bust": "small breasts",
+   "appearance": {
+    "hair": "bright red hair, bob",
+    "eyes": "pale blue",
+    "skin": "warm golden-brown skin",
+    "features": [
+     "rosy cheeks",
+     "freckled shoulders"
+    ]
+   },
+   "pubic_hair": "natural pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 52 years old, athletic build, bright red hair, bob, pale blue eyes, warm golden-brown skin, rosy cheeks, freckled shoulders, small breasts",
+   "front_image": "generic_npc_dolls/Nadine_NPC002/NPC002_Nadine_front_nude.png",
+   "back_image": "generic_npc_dolls/Nadine_NPC002/NPC002_Nadine_back_nude.png"
+  },
+  {
+   "id": "NPC003",
+   "first_name": "Marek",
+   "sex": "male",
+   "age": 39,
+   "height_cm": 178,
+   "height_ft": "5'10\"",
+   "body_type": "muscular build",
+   "bust": null,
+   "appearance": {
+    "hair": "light reddish-blonde hair, buzz cut",
+    "eyes": "grey",
+    "skin": "tanned skin",
+    "features": [
+     "fine wrinkles at the corners of the eyes",
+     "goatee"
+    ]
+   },
+   "pubic_hair": "thick pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 39 years old, muscular build, light reddish-blonde hair, buzz cut, grey eyes, tanned skin, fine wrinkles at the corners of the eyes, goatee",
+   "front_image": "generic_npc_dolls/Marek_NPC003/NPC003_Marek_front_nude.png",
+   "back_image": "generic_npc_dolls/Marek_NPC003/NPC003_Marek_back_nude.png"
+  },
+  {
+   "id": "NPC004",
+   "first_name": "Sabine",
+   "sex": "female",
+   "age": 42,
+   "height_cm": 168,
+   "height_ft": "5'6\"",
+   "body_type": "curvy figure, rounded hips",
+   "bust": "medium breasts",
+   "appearance": {
+    "hair": "white hair, low braid",
+    "eyes": "violet",
+    "skin": "light tan Mediterranean skin",
+    "features": [
+     "space between front teeth",
+     "freckled shoulders"
+    ]
+   },
+   "pubic_hair": "hairless pubic area",
+   "has_pubic_hair": false,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 42 years old, curvy figure, rounded hips, white hair, low braid, violet eyes, light tan Mediterranean skin, space between front teeth, freckled shoulders, medium breasts",
+   "front_image": "generic_npc_dolls/Sabine_NPC004/NPC004_Sabine_front_nude.png",
+   "back_image": "generic_npc_dolls/Sabine_NPC004/NPC004_Sabine_back_nude.png"
+  },
+  {
+   "id": "NPC005",
+   "first_name": "Petra",
+   "sex": "female",
+   "age": 67,
+   "height_cm": 159,
+   "height_ft": "5'3\"",
+   "body_type": "slender build",
+   "bust": "medium breasts",
+   "appearance": {
+    "hair": "black hair, asymmetric bob",
+    "eyes": "blue",
+    "skin": "tanned skin",
+    "features": [
+     "small tattoo on one hip",
+     "space between front teeth"
+    ]
+   },
+   "pubic_hair": "landing strip pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 67 years old, slender build, black hair, asymmetric bob, blue eyes, tanned skin, small tattoo on one hip, space between front teeth, medium breasts",
+   "front_image": "generic_npc_dolls/Petra_NPC005/NPC005_Petra_front_nude.png",
+   "back_image": "generic_npc_dolls/Petra_NPC005/NPC005_Petra_back_nude.png"
+  },
+  {
+   "id": "NPC006",
+   "first_name": "Wendel",
+   "sex": "male",
+   "age": 33,
+   "height_cm": 177,
+   "height_ft": "5'10\"",
+   "body_type": "athletic build",
+   "bust": null,
+   "appearance": {
+    "hair": "bright red hair, undercut",
+    "eyes": "blue",
+    "skin": "very pale skin",
+    "features": [
+     "goatee",
+     "fine wrinkles at the corners of the eyes"
+    ]
+   },
+   "pubic_hair": "thick pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 33 years old, athletic build, bright red hair, undercut, blue eyes, very pale skin, goatee, fine wrinkles at the corners of the eyes",
+   "front_image": "generic_npc_dolls/Wendel_NPC006/NPC006_Wendel_front_nude.png",
+   "back_image": "generic_npc_dolls/Wendel_NPC006/NPC006_Wendel_back_nude.png"
+  },
+  {
+   "id": "NPC007",
+   "first_name": "Corisande",
+   "sex": "female",
+   "age": 47,
+   "height_cm": 165,
+   "height_ft": "5'5\"",
+   "body_type": "muscular build",
+   "bust": "large breasts",
+   "appearance": {
+    "hair": "auburn hair, loose bun hairstyle",
+    "eyes": "brown",
+    "skin": "tanned skin",
+    "features": [
+     "dimples",
+     "laugh lines"
+    ]
+   },
+   "pubic_hair": "hairless pubic area",
+   "has_pubic_hair": false,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 47 years old, muscular build, auburn hair, loose bun hairstyle, brown eyes, tanned skin, dimples, laugh lines, large breasts",
+   "front_image": "generic_npc_dolls/Corisande_NPC007/NPC007_Corisande_front_nude.png",
+   "back_image": "generic_npc_dolls/Corisande_NPC007/NPC007_Corisande_back_nude.png"
+  },
+  {
+   "id": "NPC008",
+   "first_name": "Dagny",
+   "sex": "female",
+   "age": 30,
+   "height_cm": 171,
+   "height_ft": "5'7\"",
+   "body_type": "toned fit build",
+   "bust": "medium breasts",
+   "appearance": {
+    "hair": "reddish-brown hair, asymmetric bob",
+    "eyes": "brown",
+    "skin": "light tan Mediterranean skin",
+    "features": [
+     "space between front teeth",
+     "thick lashes"
+    ]
+   },
+   "pubic_hair": "hairless pubic area",
+   "has_pubic_hair": false,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 30 years old, toned fit build, reddish-brown hair, asymmetric bob, brown eyes, light tan Mediterranean skin, space between front teeth, thick lashes, medium breasts",
+   "front_image": "generic_npc_dolls/Dagny_NPC008/NPC008_Dagny_front_nude.png",
+   "back_image": "generic_npc_dolls/Dagny_NPC008/NPC008_Dagny_back_nude.png"
+  },
+  {
+   "id": "NPC009",
+   "first_name": "Darian",
+   "sex": "male",
+   "age": 58,
+   "height_cm": 184,
+   "height_ft": "6'0\"",
+   "body_type": "thin sinewy build",
+   "bust": null,
+   "appearance": {
+    "hair": "black hair, braided long",
+    "eyes": "pale blue",
+    "skin": "deep brown skin",
+    "features": [
+     "scar on one cheek",
+     "stubble"
+    ]
+   },
+   "pubic_hair": "thick pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 58 years old, thin sinewy build, black hair, braided long, pale blue eyes, deep brown skin, scar on one cheek, stubble",
+   "front_image": "generic_npc_dolls/Darian_NPC009/NPC009_Darian_front_nude.png",
+   "back_image": "generic_npc_dolls/Darian_NPC009/NPC009_Darian_back_nude.png"
+  },
+  {
+   "id": "NPC010",
+   "first_name": "Maren",
+   "sex": "female",
+   "age": 24,
+   "height_cm": 156,
+   "height_ft": "5'1\"",
+   "body_type": "tall slender build with long limbs",
+   "bust": "large breasts",
+   "appearance": {
+    "hair": "auburn hair, low braid",
+    "eyes": "amber",
+    "skin": "fair skin",
+    "features": [
+     "full lips",
+     "space between front teeth"
+    ]
+   },
+   "pubic_hair": "landing strip pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 24 years old, tall slender build with long limbs, auburn hair, low braid, amber eyes, fair skin, full lips, space between front teeth, large breasts",
+   "front_image": "generic_npc_dolls/Maren_NPC010/NPC010_Maren_front_nude.png",
+   "back_image": "generic_npc_dolls/Maren_NPC010/NPC010_Maren_back_nude.png"
+  },
+  {
+   "id": "NPC011",
+   "first_name": "Hollis",
+   "sex": "male",
+   "age": 68,
+   "height_cm": 171,
+   "height_ft": "5'7\"",
+   "body_type": "thick compact build, wide frame",
+   "bust": null,
+   "appearance": {
+    "hair": "light reddish-blonde hair, messy medium",
+    "eyes": "pale blue",
+    "skin": "very dark brown skin",
+    "features": [
+     "full beard",
+     "clean-shaven"
+    ]
+   },
+   "pubic_hair": "natural pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 68 years old, thick compact build, wide frame, light reddish-blonde hair, messy medium, pale blue eyes, very dark brown skin, full beard, clean-shaven",
+   "front_image": "generic_npc_dolls/Hollis_NPC011/NPC011_Hollis_front_nude.png",
+   "back_image": "generic_npc_dolls/Hollis_NPC011/NPC011_Hollis_back_nude.png"
+  },
+  {
+   "id": "NPC012",
+   "first_name": "Vanya",
+   "sex": "female",
+   "age": 38,
+   "height_cm": 168,
+   "height_ft": "5'6\"",
+   "body_type": "soft rounded figure, full belly and thighs",
+   "bust": "medium breasts",
+   "appearance": {
+    "hair": "bright red hair, pixie cut",
+    "eyes": "blue",
+    "skin": "light beige Mediterranean skin",
+    "features": [
+     "laugh lines",
+     "space between front teeth"
+    ]
+   },
+   "pubic_hair": "trimmed pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "age_presentation": "mature adult, adult face with defined cheekbones and jaw, faint lines around the eyes, fully adult proportions",
+   "prompt_tags": "adult woman, 38 years old, mature adult, adult face with defined cheekbones and jaw, faint lines around the eyes, fully adult proportions, soft rounded figure, full belly and thighs, bright red hair, pixie cut, blue eyes, light beige Mediterranean skin, laugh lines, space between front teeth, medium breasts",
+   "front_image": "generic_npc_dolls/Vanya_NPC012/NPC012_Vanya_front_nude.png",
+   "back_image": "generic_npc_dolls/Vanya_NPC012/NPC012_Vanya_back_nude.png"
+  },
+  {
+   "id": "NPC013",
+   "first_name": "Silas",
+   "sex": "male",
+   "age": 31,
+   "height_cm": 183,
+   "height_ft": "6'0\"",
+   "body_type": "thin sinewy build",
+   "bust": null,
+   "appearance": {
+    "hair": "bald",
+    "eyes": "hazel",
+    "skin": "fair skin",
+    "features": [
+     "stubble",
+     "crooked nose"
+    ]
+   },
+   "pubic_hair": "trimmed pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 31 years old, thin sinewy build, bald, hazel eyes, fair skin, stubble, crooked nose",
+   "front_image": "generic_npc_dolls/Silas_NPC013/NPC013_Silas_front_nude.png",
+   "back_image": "generic_npc_dolls/Silas_NPC013/NPC013_Silas_back_nude.png"
+  },
+  {
+   "id": "NPC014",
+   "first_name": "Katrin",
+   "sex": "female",
+   "age": 23,
+   "height_cm": 159,
+   "height_ft": "5'3\"",
+   "body_type": "wide hips and full thighs, narrow shoulders",
+   "bust": "large breasts",
+   "appearance": {
+    "hair": "golden blonde hair, high ponytail",
+    "eyes": "hazel",
+    "skin": "light beige Mediterranean skin",
+    "features": [
+     "full lips",
+     "dimples"
+    ]
+   },
+   "pubic_hair": "landing strip pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 23 years old, wide hips and full thighs, narrow shoulders, golden blonde hair, high ponytail, hazel eyes, light beige Mediterranean skin, full lips, dimples, large breasts",
+   "front_image": "generic_npc_dolls/Katrin_NPC014/NPC014_Katrin_front_nude.png",
+   "back_image": "generic_npc_dolls/Katrin_NPC014/NPC014_Katrin_back_nude.png"
+  },
+  {
+   "id": "NPC015",
+   "first_name": "Perrin",
+   "sex": "female",
+   "age": 38,
+   "height_cm": 163,
+   "height_ft": "5'4\"",
+   "body_type": "tall slender build with long limbs",
+   "bust": "large breasts",
+   "appearance": {
+    "hair": "dyed teal hair, low braid",
+    "eyes": "brown",
+    "skin": "very dark brown skin",
+    "features": [
+     "rosy cheeks",
+     "dimples"
+    ]
+   },
+   "pubic_hair": "natural pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 38 years old, tall slender build with long limbs, dyed teal hair, low braid, brown eyes, very dark brown skin, rosy cheeks, dimples, large breasts",
+   "front_image": "generic_npc_dolls/Perrin_NPC015/NPC015_Perrin_front_nude.png",
+   "back_image": "generic_npc_dolls/Perrin_NPC015/NPC015_Perrin_back_nude.png"
+  },
+  {
+   "id": "NPC016",
+   "first_name": "Mirelle",
+   "sex": "female",
+   "age": 30,
+   "height_cm": 170,
+   "height_ft": "5'7\"",
+   "body_type": "wide hips and full thighs, narrow shoulders",
+   "bust": "medium breasts",
+   "appearance": {
+    "hair": "bright red hair, bob",
+    "eyes": "pale blue",
+    "skin": "tanned skin",
+    "features": [
+     "dimples",
+     "laugh lines"
+    ]
+   },
+   "pubic_hair": "hairless pubic area",
+   "has_pubic_hair": false,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 30 years old, wide hips and full thighs, narrow shoulders, bright red hair, bob, pale blue eyes, tanned skin, dimples, laugh lines, medium breasts",
+   "front_image": "generic_npc_dolls/Mirelle_NPC016/NPC016_Mirelle_front_nude.png",
+   "back_image": "generic_npc_dolls/Mirelle_NPC016/NPC016_Mirelle_back_nude.png"
+  },
+  {
+   "id": "NPC017",
+   "first_name": "Tamsin",
+   "sex": "female",
+   "age": 48,
+   "height_cm": 181,
+   "height_ft": "5'11\"",
+   "body_type": "soft rounded figure, full belly and thighs",
+   "bust": "large breasts",
+   "appearance": {
+    "hair": "dark brown hair, shoulder-length straight",
+    "eyes": "hazel",
+    "skin": "light beige Mediterranean skin",
+    "features": [
+     "beauty mark",
+     "rosy cheeks"
+    ]
+   },
+   "pubic_hair": "hairless pubic area",
+   "has_pubic_hair": false,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 48 years old, soft rounded figure, full belly and thighs, dark brown hair, shoulder-length straight, hazel eyes, light beige Mediterranean skin, beauty mark, rosy cheeks, large breasts",
+   "front_image": "generic_npc_dolls/Tamsin_NPC017/NPC017_Tamsin_front_nude.png",
+   "back_image": "generic_npc_dolls/Tamsin_NPC017/NPC017_Tamsin_back_nude.png"
+  },
+  {
+   "id": "NPC018",
+   "first_name": "Yvaine",
+   "sex": "female",
+   "age": 52,
+   "height_cm": 158,
+   "height_ft": "5'2\"",
+   "body_type": "slender build",
+   "bust": "small breasts",
+   "appearance": {
+    "hair": "light reddish-blonde hair, loose bun hairstyle",
+    "eyes": "hazel",
+    "skin": "medium brown skin",
+    "features": [
+     "beauty mark",
+     "rosy cheeks"
+    ]
+   },
+   "pubic_hair": "hairless pubic area",
+   "has_pubic_hair": false,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 52 years old, slender build, light reddish-blonde hair, loose bun hairstyle, hazel eyes, medium brown skin, beauty mark, rosy cheeks, small breasts",
+   "front_image": "generic_npc_dolls/Yvaine_NPC018/NPC018_Yvaine_front_nude.png",
+   "back_image": "generic_npc_dolls/Yvaine_NPC018/NPC018_Yvaine_back_nude.png"
+  },
+  {
+   "id": "NPC019",
+   "first_name": "Bastian",
+   "sex": "male",
+   "age": 36,
+   "height_cm": 182,
+   "height_ft": "5'12\"",
+   "body_type": "broad shoulders, thick heavy torso",
+   "bust": null,
+   "appearance": {
+    "hair": "dark brown hair, short crop",
+    "eyes": "violet",
+    "skin": "warm golden-brown skin",
+    "features": [
+     "thick eyebrows",
+     "earring in one ear"
+    ]
+   },
+   "pubic_hair": "trimmed pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 36 years old, broad shoulders, thick heavy torso, dark brown hair, short crop, violet eyes, warm golden-brown skin, thick eyebrows, earring in one ear",
+   "front_image": "generic_npc_dolls/Bastian_NPC019/NPC019_Bastian_front_nude.png",
+   "back_image": "generic_npc_dolls/Bastian_NPC019/NPC019_Bastian_back_nude.png"
+  },
+  {
+   "id": "NPC020",
+   "first_name": "Wystan",
+   "sex": "male",
+   "age": 47,
+   "height_cm": 186,
+   "height_ft": "6'1\"",
+   "body_type": "thin build with long limbs",
+   "bust": null,
+   "appearance": {
+    "hair": "white hair, slicked back",
+    "eyes": "amber",
+    "skin": "light tan Mediterranean skin",
+    "features": [
+     "crooked nose",
+     "clean-shaven"
+    ]
+   },
+   "pubic_hair": "natural pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 47 years old, thin build with long limbs, white hair, slicked back, amber eyes, light tan Mediterranean skin, crooked nose, clean-shaven",
+   "front_image": "generic_npc_dolls/Wystan_NPC020/NPC020_Wystan_front_nude.png",
+   "back_image": "generic_npc_dolls/Wystan_NPC020/NPC020_Wystan_back_nude.png"
+  },
+  {
+   "id": "NPC021",
+   "first_name": "Thea",
+   "sex": "female",
+   "age": 27,
+   "height_cm": 153,
+   "height_ft": "5'0\"",
+   "body_type": "wide hips and full thighs, narrow shoulders",
+   "bust": "small breasts",
+   "appearance": {
+    "hair": "ash brown hair, shoulder-length straight",
+    "eyes": "pale blue",
+    "skin": "deep brown skin",
+    "features": [
+     "thick lashes",
+     "sharp cheekbones"
+    ]
+   },
+   "pubic_hair": "landing strip pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 27 years old, wide hips and full thighs, narrow shoulders, ash brown hair, shoulder-length straight, pale blue eyes, deep brown skin, thick lashes, sharp cheekbones, small breasts",
+   "front_image": "generic_npc_dolls/Thea_NPC021/NPC021_Thea_front_nude.png",
+   "back_image": "generic_npc_dolls/Thea_NPC021/NPC021_Thea_back_nude.png"
+  },
+  {
+   "id": "NPC022",
+   "first_name": "Osric",
+   "sex": "male",
+   "age": 36,
+   "height_cm": 178,
+   "height_ft": "5'10\"",
+   "body_type": "broad shoulders, thick heavy torso",
+   "bust": null,
+   "appearance": {
+    "hair": "dyed teal hair, undercut",
+    "eyes": "green",
+    "skin": "deep brown skin",
+    "features": [
+     "fine wrinkles at the corners of the eyes",
+     "scar on one cheek"
+    ]
+   },
+   "pubic_hair": "natural pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 36 years old, broad shoulders, thick heavy torso, dyed teal hair, undercut, green eyes, deep brown skin, fine wrinkles at the corners of the eyes, scar on one cheek",
+   "front_image": "generic_npc_dolls/Osric_NPC022/NPC022_Osric_front_nude.png",
+   "back_image": "generic_npc_dolls/Osric_NPC022/NPC022_Osric_back_nude.png"
+  },
+  {
+   "id": "NPC023",
+   "first_name": "Nella",
+   "sex": "female",
+   "age": 47,
+   "height_cm": 166,
+   "height_ft": "5'5\"",
+   "body_type": "toned fit build",
+   "bust": "large breasts",
+   "appearance": {
+    "hair": "glossy blue-black hair, pixie cut",
+    "eyes": "amber",
+    "skin": "medium brown skin",
+    "features": [
+     "beauty mark",
+     "thick lashes"
+    ]
+   },
+   "pubic_hair": "natural pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 47 years old, toned fit build, glossy blue-black hair, pixie cut, amber eyes, medium brown skin, beauty mark, thick lashes, large breasts",
+   "front_image": "generic_npc_dolls/Nella_NPC023/NPC023_Nella_front_nude.png",
+   "back_image": "generic_npc_dolls/Nella_NPC023/NPC023_Nella_back_nude.png"
+  },
+  {
+   "id": "NPC024",
+   "first_name": "Corvin",
+   "sex": "male",
+   "age": 24,
+   "height_cm": 174,
+   "height_ft": "5'9\"",
+   "body_type": "lean build",
+   "bust": null,
+   "appearance": {
+    "hair": "silver-grey hair, long tied back",
+    "eyes": "amber",
+    "skin": "very pale skin",
+    "features": [
+     "tattoos on both forearms",
+     "earring in one ear"
+    ]
+   },
+   "pubic_hair": "natural pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 24 years old, lean build, silver-grey hair, long tied back, amber eyes, very pale skin, tattoos on both forearms, earring in one ear",
+   "front_image": "generic_npc_dolls/Corvin_NPC024/NPC024_Corvin_front_nude.png",
+   "back_image": "generic_npc_dolls/Corvin_NPC024/NPC024_Corvin_back_nude.png"
+  },
+  {
+   "id": "NPC025",
+   "first_name": "Rurik",
+   "sex": "male",
+   "age": 32,
+   "height_cm": 167,
+   "height_ft": "5'6\"",
+   "body_type": "broad deep chest, thick torso",
+   "bust": null,
+   "appearance": {
+    "hair": "bright red hair, receding short",
+    "eyes": "violet",
+    "skin": "very pale skin",
+    "features": [
+     "stubble",
+     "crooked nose"
+    ]
+   },
+   "pubic_hair": "thick pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 32 years old, broad deep chest, thick torso, bright red hair, receding short, violet eyes, very pale skin, stubble, crooked nose",
+   "front_image": "generic_npc_dolls/Rurik_NPC025/NPC025_Rurik_front_nude.png",
+   "back_image": "generic_npc_dolls/Rurik_NPC025/NPC025_Rurik_back_nude.png"
+  },
+  {
+   "id": "NPC026",
+   "first_name": "Falk",
+   "sex": "male",
+   "age": 41,
+   "height_cm": 187,
+   "height_ft": "6'2\"",
+   "body_type": "athletic build",
+   "bust": null,
+   "appearance": {
+    "hair": "light reddish-blonde hair, short crop",
+    "eyes": "amber",
+    "skin": "tanned skin",
+    "features": [
+     "square jaw",
+     "tattoos on both forearms"
+    ]
+   },
+   "pubic_hair": "natural pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 41 years old, athletic build, light reddish-blonde hair, short crop, amber eyes, tanned skin, square jaw, tattoos on both forearms",
+   "front_image": "generic_npc_dolls/Falk_NPC026/NPC026_Falk_front_nude.png",
+   "back_image": "generic_npc_dolls/Falk_NPC026/NPC026_Falk_back_nude.png"
+  },
+  {
+   "id": "NPC027",
+   "first_name": "Ivo",
+   "sex": "male",
+   "age": 36,
+   "height_cm": 172,
+   "height_ft": "5'8\"",
+   "body_type": "thin sinewy build",
+   "bust": null,
+   "appearance": {
+    "hair": "dyed light purple hair, messy medium",
+    "eyes": "hazel",
+    "skin": "very dark brown skin",
+    "features": [
+     "earring in one ear",
+     "stubble"
+    ]
+   },
+   "pubic_hair": "trimmed pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 36 years old, thin sinewy build, dyed light purple hair, messy medium, hazel eyes, very dark brown skin, earring in one ear, stubble",
+   "front_image": "generic_npc_dolls/Ivo_NPC027/NPC027_Ivo_front_nude.png",
+   "back_image": "generic_npc_dolls/Ivo_NPC027/NPC027_Ivo_back_nude.png"
+  },
+  {
+   "id": "NPC028",
+   "first_name": "Daria",
+   "sex": "female",
+   "age": 38,
+   "height_cm": 161,
+   "height_ft": "5'3\"",
+   "body_type": "athletic build",
+   "bust": "large breasts",
+   "appearance": {
+    "hair": "dyed teal hair, curly",
+    "eyes": "pale blue",
+    "skin": "fair skin with freckles",
+    "features": [
+     "sharp cheekbones",
+     "nose stud"
+    ]
+   },
+   "pubic_hair": "hairless pubic area",
+   "has_pubic_hair": false,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 38 years old, athletic build, dyed teal hair, curly, pale blue eyes, fair skin with freckles, sharp cheekbones, nose stud, large breasts",
+   "front_image": "generic_npc_dolls/Daria_NPC028/NPC028_Daria_front_nude.png",
+   "back_image": "generic_npc_dolls/Daria_NPC028/NPC028_Daria_back_nude.png"
+  },
+  {
+   "id": "NPC029",
+   "first_name": "Kael",
+   "sex": "male",
+   "age": 53,
+   "height_cm": 187,
+   "height_ft": "6'2\"",
+   "body_type": "slim build",
+   "bust": null,
+   "appearance": {
+    "hair": "light reddish-blonde hair, receding short",
+    "eyes": "amber",
+    "skin": "fair skin with freckles",
+    "features": [
+     "moustache",
+     "goatee"
+    ]
+   },
+   "pubic_hair": "trimmed pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 53 years old, slim build, light reddish-blonde hair, receding short, amber eyes, fair skin with freckles, moustache, goatee",
+   "front_image": "generic_npc_dolls/Kael_NPC029/NPC029_Kael_front_nude.png",
+   "back_image": "generic_npc_dolls/Kael_NPC029/NPC029_Kael_back_nude.png"
+  },
+  {
+   "id": "NPC030",
+   "first_name": "Soren",
+   "sex": "male",
+   "age": 41,
+   "height_cm": 185,
+   "height_ft": "6'1\"",
+   "body_type": "muscular build",
+   "bust": null,
+   "appearance": {
+    "hair": "bald",
+    "eyes": "brown",
+    "skin": "very dark brown skin",
+    "features": [
+     "tattoos on both forearms",
+     "full beard"
+    ]
+   },
+   "pubic_hair": "trimmed pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 41 years old, muscular build, bald, brown eyes, very dark brown skin, tattoos on both forearms, full beard",
+   "front_image": "generic_npc_dolls/Soren_NPC030/NPC030_Soren_front_nude.png",
+   "back_image": "generic_npc_dolls/Soren_NPC030/NPC030_Soren_back_nude.png"
+  },
+  {
+   "id": "NPC031",
+   "first_name": "Pell",
+   "sex": "male",
+   "age": 53,
+   "height_cm": 189,
+   "height_ft": "6'2\"",
+   "body_type": "average build with a soft belly",
+   "bust": null,
+   "appearance": {
+    "hair": "bright red hair, buzz cut",
+    "eyes": "grey",
+    "skin": "fair skin with freckles",
+    "features": [
+     "clean-shaven",
+     "goatee"
+    ]
+   },
+   "pubic_hair": "natural pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 53 years old, average build with a soft belly, bright red hair, buzz cut, grey eyes, fair skin with freckles, clean-shaven, goatee",
+   "front_image": "generic_npc_dolls/Pell_NPC031/NPC031_Pell_front_nude.png",
+   "back_image": "generic_npc_dolls/Pell_NPC031/NPC031_Pell_back_nude.png"
+  },
+  {
+   "id": "NPC032",
+   "first_name": "Ulric",
+   "sex": "male",
+   "age": 23,
+   "height_cm": 180,
+   "height_ft": "5'11\"",
+   "body_type": "slim build",
+   "bust": null,
+   "appearance": {
+    "hair": "dark brown hair, messy medium",
+    "eyes": "blue",
+    "skin": "fair skin with freckles",
+    "features": [
+     "full beard",
+     "thick eyebrows"
+    ]
+   },
+   "pubic_hair": "natural pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 23 years old, slim build, dark brown hair, messy medium, blue eyes, fair skin with freckles, full beard, thick eyebrows",
+   "front_image": "generic_npc_dolls/Ulric_NPC032/NPC032_Ulric_front_nude.png",
+   "back_image": "generic_npc_dolls/Ulric_NPC032/NPC032_Ulric_back_nude.png"
+  },
+  {
+   "id": "NPC033",
+   "first_name": "Zane",
+   "sex": "male",
+   "age": 22,
+   "height_cm": 194,
+   "height_ft": "6'4\"",
+   "body_type": "thin sinewy build",
+   "bust": null,
+   "appearance": {
+    "hair": "light reddish-blonde hair, shoulder-length",
+    "eyes": "hazel",
+    "skin": "very pale skin",
+    "features": [
+     "goatee",
+     "earring in one ear"
+    ]
+   },
+   "pubic_hair": "trimmed pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 22 years old, thin sinewy build, light reddish-blonde hair, shoulder-length, hazel eyes, very pale skin, goatee, earring in one ear",
+   "front_image": "generic_npc_dolls/Zane_NPC033/NPC033_Zane_front_nude.png",
+   "back_image": "generic_npc_dolls/Zane_NPC033/NPC033_Zane_back_nude.png"
+  },
+  {
+   "id": "NPC034",
+   "first_name": "Ilse",
+   "sex": "female",
+   "age": 62,
+   "height_cm": 173,
+   "height_ft": "5'8\"",
+   "body_type": "full bust and full hips with a narrow waist",
+   "bust": "large breasts",
+   "appearance": {
+    "hair": "dyed teal hair, double bun hairstyle",
+    "eyes": "dark brown",
+    "skin": "fair skin with freckles",
+    "features": [
+     "beauty mark",
+     "nose stud"
+    ]
+   },
+   "pubic_hair": "natural pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 62 years old, full bust and full hips with a narrow waist, dyed teal hair, double bun hairstyle, dark brown eyes, fair skin with freckles, beauty mark, nose stud, large breasts",
+   "front_image": "generic_npc_dolls/Ilse_NPC034/NPC034_Ilse_front_nude.png",
+   "back_image": "generic_npc_dolls/Ilse_NPC034/NPC034_Ilse_back_nude.png"
+  },
+  {
+   "id": "NPC035",
+   "first_name": "Bram",
+   "sex": "male",
+   "age": 66,
+   "height_cm": 187,
+   "height_ft": "6'2\"",
+   "body_type": "athletic build",
+   "bust": null,
+   "appearance": {
+    "hair": "silver-grey hair, long tied back",
+    "eyes": "amber",
+    "skin": "very dark brown skin",
+    "features": [
+     "tattoos on both forearms",
+     "stubble"
+    ]
+   },
+   "pubic_hair": "thick pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 66 years old, athletic build, silver-grey hair, long tied back, amber eyes, very dark brown skin, tattoos on both forearms, stubble",
+   "front_image": "generic_npc_dolls/Bram_NPC035/NPC035_Bram_front_nude.png",
+   "back_image": "generic_npc_dolls/Bram_NPC035/NPC035_Bram_back_nude.png"
+  },
+  {
+   "id": "NPC036",
+   "first_name": "Xan",
+   "sex": "male",
+   "age": 42,
+   "height_cm": 185,
+   "height_ft": "6'1\"",
+   "body_type": "thin sinewy build",
+   "bust": null,
+   "appearance": {
+    "hair": "platinum blonde hair, buzz cut",
+    "eyes": "violet",
+    "skin": "light beige Mediterranean skin",
+    "features": [
+     "stubble",
+     "scar on one cheek"
+    ]
+   },
+   "pubic_hair": "thick pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 42 years old, thin sinewy build, platinum blonde hair, buzz cut, violet eyes, light beige Mediterranean skin, stubble, scar on one cheek",
+   "front_image": "generic_npc_dolls/Xan_NPC036/NPC036_Xan_front_nude.png",
+   "back_image": "generic_npc_dolls/Xan_NPC036/NPC036_Xan_back_nude.png"
+  },
+  {
+   "id": "NPC037",
+   "first_name": "Tobin",
+   "sex": "male",
+   "age": 63,
+   "height_cm": 175,
+   "height_ft": "5'9\"",
+   "body_type": "lean build",
+   "bust": null,
+   "appearance": {
+    "hair": "reddish-brown hair, shaggy",
+    "eyes": "pale blue",
+    "skin": "very dark brown skin",
+    "features": [
+     "fine wrinkles at the corners of the eyes",
+     "tattoos on both forearms"
+    ]
+   },
+   "pubic_hair": "trimmed pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 63 years old, lean build, reddish-brown hair, shaggy, pale blue eyes, very dark brown skin, fine wrinkles at the corners of the eyes, tattoos on both forearms",
+   "front_image": "generic_npc_dolls/Tobin_NPC037/NPC037_Tobin_front_nude.png",
+   "back_image": "generic_npc_dolls/Tobin_NPC037/NPC037_Tobin_back_nude.png"
+  },
+  {
+   "id": "NPC038",
+   "first_name": "Delphine",
+   "sex": "female",
+   "age": 59,
+   "height_cm": 164,
+   "height_ft": "5'5\"",
+   "body_type": "slender build",
+   "bust": "medium breasts",
+   "appearance": {
+    "hair": "golden blonde hair, asymmetric bob",
+    "eyes": "dark brown",
+    "skin": "light beige Mediterranean skin",
+    "features": [
+     "small tattoo on one hip",
+     "beauty mark"
+    ]
+   },
+   "pubic_hair": "natural pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 59 years old, slender build, golden blonde hair, asymmetric bob, dark brown eyes, light beige Mediterranean skin, small tattoo on one hip, beauty mark, medium breasts",
+   "front_image": "generic_npc_dolls/Delphine_NPC038/NPC038_Delphine_front_nude.png",
+   "back_image": "generic_npc_dolls/Delphine_NPC038/NPC038_Delphine_back_nude.png"
+  },
+  {
+   "id": "NPC039",
+   "first_name": "Gideon",
+   "sex": "male",
+   "age": 46,
+   "height_cm": 175,
+   "height_ft": "5'9\"",
+   "body_type": "slim build",
+   "bust": null,
+   "appearance": {
+    "hair": "bald",
+    "eyes": "violet",
+    "skin": "fair skin",
+    "features": [
+     "tattoos on both forearms",
+     "fine wrinkles at the corners of the eyes"
+    ]
+   },
+   "pubic_hair": "natural pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 46 years old, slim build, bald, violet eyes, fair skin, tattoos on both forearms, fine wrinkles at the corners of the eyes",
+   "front_image": "generic_npc_dolls/Gideon_NPC039/NPC039_Gideon_front_nude.png",
+   "back_image": "generic_npc_dolls/Gideon_NPC039/NPC039_Gideon_back_nude.png"
+  },
+  {
+   "id": "NPC040",
+   "first_name": "Elke",
+   "sex": "female",
+   "age": 36,
+   "height_cm": 170,
+   "height_ft": "5'7\"",
+   "body_type": "tall slender build with long limbs",
+   "bust": "large breasts",
+   "appearance": {
+    "hair": "black hair, bob",
+    "eyes": "green",
+    "skin": "tanned skin",
+    "features": [
+     "thick lashes",
+     "full lips"
+    ]
+   },
+   "pubic_hair": "landing strip pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 36 years old, tall slender build with long limbs, black hair, bob, green eyes, tanned skin, thick lashes, full lips, large breasts",
+   "front_image": "generic_npc_dolls/Elke_NPC040/NPC040_Elke_front_nude.png",
+   "back_image": "generic_npc_dolls/Elke_NPC040/NPC040_Elke_back_nude.png"
+  },
+  {
+   "id": "NPC041",
+   "first_name": "Astrid",
+   "sex": "female",
+   "age": 63,
+   "height_cm": 167,
+   "height_ft": "5'6\"",
+   "body_type": "full bust and full hips with a narrow waist",
+   "bust": "medium breasts",
+   "appearance": {
+    "hair": "dyed light purple hair, bob",
+    "eyes": "hazel",
+    "skin": "fair skin",
+    "features": [
+     "thick lashes",
+     "rosy cheeks"
+    ]
+   },
+   "pubic_hair": "natural pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 63 years old, full bust and full hips with a narrow waist, dyed light purple hair, bob, hazel eyes, fair skin, thick lashes, rosy cheeks, medium breasts",
+   "front_image": "generic_npc_dolls/Astrid_NPC041/NPC041_Astrid_front_nude.png",
+   "back_image": "generic_npc_dolls/Astrid_NPC041/NPC041_Astrid_back_nude.png"
+  },
+  {
+   "id": "NPC042",
+   "first_name": "Florian",
+   "sex": "male",
+   "age": 66,
+   "height_cm": 192,
+   "height_ft": "6'4\"",
+   "body_type": "lean build",
+   "bust": null,
+   "appearance": {
+    "hair": "ash brown hair, long tied back",
+    "eyes": "hazel",
+    "skin": "warm golden-brown skin",
+    "features": [
+     "tattoos on both forearms",
+     "crooked nose"
+    ]
+   },
+   "pubic_hair": "thick pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 66 years old, lean build, ash brown hair, long tied back, hazel eyes, warm golden-brown skin, tattoos on both forearms, crooked nose",
+   "front_image": "generic_npc_dolls/Florian_NPC042/NPC042_Florian_front_nude.png",
+   "back_image": "generic_npc_dolls/Florian_NPC042/NPC042_Florian_back_nude.png"
+  },
+  {
+   "id": "NPC043",
+   "first_name": "Fiora",
+   "sex": "female",
+   "age": 22,
+   "height_cm": 169,
+   "height_ft": "5'7\"",
+   "body_type": "muscular build",
+   "bust": "medium breasts",
+   "appearance": {
+    "hair": "dyed light purple hair, loose bun hairstyle",
+    "eyes": "dark brown",
+    "skin": "medium brown skin",
+    "features": [
+     "beauty mark",
+     "dimples"
+    ]
+   },
+   "pubic_hair": "hairless pubic area",
+   "has_pubic_hair": false,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 22 years old, muscular build, dyed light purple hair, loose bun hairstyle, dark brown eyes, medium brown skin, beauty mark, dimples, medium breasts",
+   "front_image": "generic_npc_dolls/Fiora_NPC043/NPC043_Fiora_front_nude.png",
+   "back_image": "generic_npc_dolls/Fiora_NPC043/NPC043_Fiora_back_nude.png"
+  },
+  {
+   "id": "NPC044",
+   "first_name": "Yorick",
+   "sex": "male",
+   "age": 66,
+   "height_cm": 173,
+   "height_ft": "5'8\"",
+   "body_type": "broad shoulders, thick heavy torso",
+   "bust": null,
+   "appearance": {
+    "hair": "bald",
+    "eyes": "hazel",
+    "skin": "fair skin",
+    "features": [
+     "goatee",
+     "crooked nose"
+    ]
+   },
+   "pubic_hair": "trimmed pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 66 years old, broad shoulders, thick heavy torso, bald, hazel eyes, fair skin, goatee, crooked nose",
+   "front_image": "generic_npc_dolls/Yorick_NPC044/NPC044_Yorick_front_nude.png",
+   "back_image": "generic_npc_dolls/Yorick_NPC044/NPC044_Yorick_back_nude.png"
+  },
+  {
+   "id": "NPC045",
+   "first_name": "Liora",
+   "sex": "female",
+   "age": 62,
+   "height_cm": 156,
+   "height_ft": "5'1\"",
+   "body_type": "slim build",
+   "bust": "large breasts",
+   "appearance": {
+    "hair": "golden blonde hair, bob",
+    "eyes": "blue",
+    "skin": "very dark brown skin",
+    "features": [
+     "full lips",
+     "dimples"
+    ]
+   },
+   "pubic_hair": "landing strip pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 62 years old, slim build, golden blonde hair, bob, blue eyes, very dark brown skin, full lips, dimples, large breasts",
+   "front_image": "generic_npc_dolls/Liora_NPC045/NPC045_Liora_front_nude.png",
+   "back_image": "generic_npc_dolls/Liora_NPC045/NPC045_Liora_back_nude.png"
+  },
+  {
+   "id": "NPC046",
+   "first_name": "Rosalind",
+   "sex": "female",
+   "age": 35,
+   "height_cm": 158,
+   "height_ft": "5'2\"",
+   "body_type": "wide hips and full thighs, narrow shoulders",
+   "bust": "medium breasts",
+   "appearance": {
+    "hair": "dyed light purple hair, high ponytail",
+    "eyes": "pale blue",
+    "skin": "medium brown skin",
+    "features": [
+     "laugh lines",
+     "heavy-lidded eyes"
+    ]
+   },
+   "pubic_hair": "hairless pubic area",
+   "has_pubic_hair": false,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 35 years old, wide hips and full thighs, narrow shoulders, dyed light purple hair, high ponytail, pale blue eyes, medium brown skin, laugh lines, heavy-lidded eyes, medium breasts",
+   "front_image": "generic_npc_dolls/Rosalind_NPC046/NPC046_Rosalind_front_nude.png",
+   "back_image": "generic_npc_dolls/Rosalind_NPC046/NPC046_Rosalind_back_nude.png"
+  },
+  {
+   "id": "NPC047",
+   "first_name": "Faye",
+   "sex": "female",
+   "age": 25,
+   "height_cm": 174,
+   "height_ft": "5'9\"",
+   "body_type": "tall slender build with long limbs",
+   "bust": "medium breasts",
+   "appearance": {
+    "hair": "dark brown hair, curly",
+    "eyes": "dark brown",
+    "skin": "medium brown skin",
+    "features": [
+     "dimples",
+     "freckled shoulders"
+    ]
+   },
+   "pubic_hair": "hairless pubic area",
+   "has_pubic_hair": false,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 25 years old, tall slender build with long limbs, dark brown hair, curly, dark brown eyes, medium brown skin, dimples, freckled shoulders, medium breasts",
+   "front_image": "generic_npc_dolls/Faye_NPC047/NPC047_Faye_front_nude.png",
+   "back_image": "generic_npc_dolls/Faye_NPC047/NPC047_Faye_back_nude.png"
+  },
+  {
+   "id": "NPC048",
+   "first_name": "Jessamy",
+   "sex": "female",
+   "age": 23,
+   "height_cm": 170,
+   "height_ft": "5'7\"",
+   "body_type": "slim",
+   "bust": "small breasts",
+   "appearance": {
+    "hair": "long dark-brown hair, high ponytail",
+    "eyes": "brown",
+    "skin": "tan-brown skin",
+    "features": [
+     "small lower-back tattoo"
+    ]
+   },
+   "pubic_hair": "trimmed pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 23 years old, slim, small breasts, long dark-brown hair, high ponytail, brown eyes, tan-brown skin, small lower-back tattoo",
+   "front_image": "generic_npc_dolls/Jessamy_NPC048/NPC048_Jessamy_front_nude.png",
+   "back_image": "generic_npc_dolls/Jessamy_NPC048/NPC048_Jessamy_back_nude.png",
+   "override_note": "2026-11-30 Faron approved: current doll look (Ch3 thrower, front md5 68ee824f, seed 348) replaces roster v0.2 text per Plots."
+  },
+  {
+   "id": "NPC049",
+   "first_name": "Adela",
+   "sex": "female",
+   "age": 26,
+   "height_cm": 174,
+   "height_ft": "5'9\"",
+   "body_type": "slender build",
+   "bust": "small breasts",
+   "appearance": {
+    "hair": "bright red hair, long wavy",
+    "eyes": "blue",
+    "skin": "light tan Mediterranean skin",
+    "features": [
+     "rosy cheeks",
+     "beauty mark"
+    ]
+   },
+   "pubic_hair": "hairless pubic area",
+   "has_pubic_hair": false,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 26 years old, slender build, bright red hair, long wavy, blue eyes, light tan Mediterranean skin, rosy cheeks, beauty mark, small breasts",
+   "front_image": "generic_npc_dolls/Adela_NPC049/NPC049_Adela_front_nude.png",
+   "back_image": "generic_npc_dolls/Adela_NPC049/NPC049_Adela_back_nude.png"
+  },
+  {
+   "id": "NPC050",
+   "first_name": "Bettina",
+   "sex": "female",
+   "age": 62,
+   "height_cm": 164,
+   "height_ft": "5'5\"",
+   "body_type": "wide hips and full thighs, narrow shoulders",
+   "bust": "small breasts",
+   "appearance": {
+    "hair": "silver-grey hair, high ponytail",
+    "eyes": "green",
+    "skin": "fair skin",
+    "features": [
+     "thick lashes",
+     "laugh lines"
+    ]
+   },
+   "pubic_hair": "hairless pubic area",
+   "has_pubic_hair": false,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 62 years old, wide hips and full thighs, narrow shoulders, silver-grey hair, high ponytail, green eyes, fair skin, thick lashes, laugh lines, small breasts",
+   "front_image": "generic_npc_dolls/Bettina_NPC050/NPC050_Bettina_front_nude.png",
+   "back_image": "generic_npc_dolls/Bettina_NPC050/NPC050_Bettina_back_nude.png"
+  },
+  {
+   "id": "NPC051",
+   "first_name": "Emeric",
+   "sex": "male",
+   "age": 35,
+   "height_cm": 179,
+   "height_ft": "5'10\"",
+   "body_type": "broad shoulders, thick heavy torso",
+   "bust": null,
+   "appearance": {
+    "hair": "dyed light purple hair, undercut",
+    "eyes": "brown",
+    "skin": "fair skin with freckles",
+    "features": [
+     "goatee",
+     "full beard"
+    ]
+   },
+   "pubic_hair": "natural pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 35 years old, broad shoulders, thick heavy torso, dyed light purple hair, undercut, brown eyes, fair skin with freckles, goatee, full beard",
+   "front_image": "generic_npc_dolls/Emeric_NPC051/NPC051_Emeric_front_nude.png",
+   "back_image": "generic_npc_dolls/Emeric_NPC051/NPC051_Emeric_back_nude.png"
+  },
+  {
+   "id": "NPC052",
+   "first_name": "Greta",
+   "sex": "female",
+   "age": 55,
+   "height_cm": 159,
+   "height_ft": "5'3\"",
+   "body_type": "tall slender build with long limbs",
+   "bust": "medium breasts",
+   "appearance": {
+    "hair": "bright red hair, high ponytail",
+    "eyes": "violet",
+    "skin": "fair skin with freckles",
+    "features": [
+     "beauty mark",
+     "freckled shoulders"
+    ]
+   },
+   "pubic_hair": "landing strip pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 55 years old, tall slender build with long limbs, bright red hair, high ponytail, violet eyes, fair skin with freckles, beauty mark, freckled shoulders, medium breasts",
+   "front_image": "generic_npc_dolls/Greta_NPC052/NPC052_Greta_front_nude.png",
+   "back_image": "generic_npc_dolls/Greta_NPC052/NPC052_Greta_back_nude.png"
+  },
+  {
+   "id": "NPC053",
+   "first_name": "Ansel",
+   "sex": "male",
+   "age": 42,
+   "height_cm": 182,
+   "height_ft": "5'12\"",
+   "body_type": "thick compact build, wide frame",
+   "bust": null,
+   "appearance": {
+    "hair": "grey-streaked black hair, messy medium",
+    "eyes": "violet",
+    "skin": "warm golden-brown skin",
+    "features": [
+     "thick eyebrows",
+     "scar on one cheek"
+    ]
+   },
+   "pubic_hair": "thick pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 42 years old, thick compact build, wide frame, grey-streaked black hair, messy medium, violet eyes, warm golden-brown skin, thick eyebrows, scar on one cheek",
+   "front_image": "generic_npc_dolls/Ansel_NPC053/NPC053_Ansel_front_nude.png",
+   "back_image": "generic_npc_dolls/Ansel_NPC053/NPC053_Ansel_back_nude.png"
+  },
+  {
+   "id": "NPC054",
+   "first_name": "Brielle",
+   "sex": "female",
+   "age": 67,
+   "height_cm": 162,
+   "height_ft": "5'4\"",
+   "body_type": "soft rounded figure, full belly and thighs",
+   "bust": "large breasts",
+   "appearance": {
+    "hair": "black hair, long straight",
+    "eyes": "dark brown",
+    "skin": "fair skin with freckles",
+    "features": [
+     "thick lashes",
+     "nose stud"
+    ]
+   },
+   "pubic_hair": "hairless pubic area",
+   "has_pubic_hair": false,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 67 years old, soft rounded figure, full belly and thighs, black hair, long straight, dark brown eyes, fair skin with freckles, thick lashes, nose stud, large breasts",
+   "front_image": "generic_npc_dolls/Brielle_NPC054/NPC054_Brielle_front_nude.png",
+   "back_image": "generic_npc_dolls/Brielle_NPC054/NPC054_Brielle_back_nude.png"
+  },
+  {
+   "id": "NPC055",
+   "first_name": "Esme",
+   "sex": "female",
+   "age": 42,
+   "height_cm": 156,
+   "height_ft": "5'1\"",
+   "body_type": "tall slender build with long limbs",
+   "bust": "small breasts",
+   "appearance": {
+    "hair": "light reddish-blonde hair, long straight",
+    "eyes": "green",
+    "skin": "deep brown skin",
+    "features": [
+     "nose stud",
+     "thick lashes"
+    ]
+   },
+   "pubic_hair": "trimmed pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 42 years old, tall slender build with long limbs, light reddish-blonde hair, long straight, green eyes, deep brown skin, nose stud, thick lashes, small breasts",
+   "front_image": "generic_npc_dolls/Esme_NPC055/NPC055_Esme_front_nude.png",
+   "back_image": "generic_npc_dolls/Esme_NPC055/NPC055_Esme_back_nude.png"
+  },
+  {
+   "id": "NPC056",
+   "first_name": "Lenora",
+   "sex": "female",
+   "age": 30,
+   "height_cm": 165,
+   "height_ft": "5'5\"",
+   "body_type": "soft rounded figure, full belly and thighs",
+   "bust": "medium breasts",
+   "appearance": {
+    "hair": "dark brown hair, long wavy",
+    "eyes": "hazel",
+    "skin": "light beige Mediterranean skin",
+    "features": [
+     "beauty mark",
+     "laugh lines"
+    ]
+   },
+   "pubic_hair": "natural pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 30 years old, soft rounded figure, full belly and thighs, dark brown hair, long wavy, hazel eyes, light beige Mediterranean skin, beauty mark, laugh lines, medium breasts",
+   "front_image": "generic_npc_dolls/Lenora_NPC056/NPC056_Lenora_front_nude.png",
+   "back_image": "generic_npc_dolls/Lenora_NPC056/NPC056_Lenora_back_nude.png"
+  },
+  {
+   "id": "NPC057",
+   "first_name": "Varn",
+   "sex": "male",
+   "age": 53,
+   "height_cm": 187,
+   "height_ft": "6'2\"",
+   "body_type": "thick compact build, wide frame",
+   "bust": null,
+   "appearance": {
+    "hair": "silver-grey hair, receding short",
+    "eyes": "grey",
+    "skin": "tanned skin",
+    "features": [
+     "earring in one ear",
+     "goatee"
+    ]
+   },
+   "pubic_hair": "trimmed pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 53 years old, thick compact build, wide frame, silver-grey hair, receding short, grey eyes, tanned skin, earring in one ear, goatee",
+   "front_image": "generic_npc_dolls/Varn_NPC057/NPC057_Varn_front_nude.png",
+   "back_image": "generic_npc_dolls/Varn_NPC057/NPC057_Varn_back_nude.png"
+  },
+  {
+   "id": "NPC058",
+   "first_name": "Lucan",
+   "sex": "male",
+   "age": 61,
+   "height_cm": 177,
+   "height_ft": "5'10\"",
+   "body_type": "broad shoulders, thick heavy torso",
+   "bust": null,
+   "appearance": {
+    "hair": "reddish-brown hair, slicked back",
+    "eyes": "dark brown",
+    "skin": "light beige Mediterranean skin",
+    "features": [
+     "full beard",
+     "tattoos on both forearms"
+    ]
+   },
+   "pubic_hair": "thick pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 61 years old, broad shoulders, thick heavy torso, reddish-brown hair, slicked back, dark brown eyes, light beige Mediterranean skin, full beard, tattoos on both forearms",
+   "front_image": "generic_npc_dolls/Lucan_NPC058/NPC058_Lucan_front_nude.png",
+   "back_image": "generic_npc_dolls/Lucan_NPC058/NPC058_Lucan_back_nude.png"
+  },
+  {
+   "id": "NPC059",
+   "first_name": "Verity",
+   "sex": "female",
+   "age": 41,
+   "height_cm": 160,
+   "height_ft": "5'3\"",
+   "body_type": "muscular build",
+   "bust": "medium breasts",
+   "appearance": {
+    "hair": "grey-streaked black hair, long straight",
+    "eyes": "violet",
+    "skin": "medium brown skin",
+    "features": [
+     "beauty mark",
+     "rosy cheeks"
+    ]
+   },
+   "pubic_hair": "trimmed pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 41 years old, muscular build, grey-streaked black hair, long straight, violet eyes, medium brown skin, beauty mark, rosy cheeks, medium breasts",
+   "front_image": "generic_npc_dolls/Verity_NPC059/NPC059_Verity_front_nude.png",
+   "back_image": "generic_npc_dolls/Verity_NPC059/NPC059_Verity_back_nude.png"
+  },
+  {
+   "id": "NPC060",
+   "first_name": "Hale",
+   "sex": "male",
+   "age": 23,
+   "height_cm": 180,
+   "height_ft": "5'11\"",
+   "body_type": "thin build with long limbs",
+   "bust": null,
+   "appearance": {
+    "hair": "light reddish-blonde hair, braided long",
+    "eyes": "amber",
+    "skin": "deep brown skin",
+    "features": [
+     "square jaw",
+     "clean-shaven"
+    ]
+   },
+   "pubic_hair": "thick pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 23 years old, thin build with long limbs, light reddish-blonde hair, braided long, amber eyes, deep brown skin, square jaw, clean-shaven",
+   "front_image": "generic_npc_dolls/Hale_NPC060/NPC060_Hale_front_nude.png",
+   "back_image": "generic_npc_dolls/Hale_NPC060/NPC060_Hale_back_nude.png"
+  },
+  {
+   "id": "NPC061",
+   "first_name": "Bryony",
+   "sex": "female",
+   "age": 60,
+   "height_cm": 173,
+   "height_ft": "5'8\"",
+   "body_type": "tall slender build with long limbs",
+   "bust": "medium breasts",
+   "appearance": {
+    "hair": "bright red hair, bob",
+    "eyes": "blue",
+    "skin": "warm golden-brown skin",
+    "features": [
+     "heavy-lidded eyes",
+     "nose stud"
+    ]
+   },
+   "pubic_hair": "hairless pubic area",
+   "has_pubic_hair": false,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 60 years old, tall slender build with long limbs, bright red hair, bob, blue eyes, warm golden-brown skin, heavy-lidded eyes, nose stud, medium breasts",
+   "front_image": "generic_npc_dolls/Bryony_NPC061/NPC061_Bryony_front_nude.png",
+   "back_image": "generic_npc_dolls/Bryony_NPC061/NPC061_Bryony_back_nude.png"
+  },
+  {
+   "id": "NPC062",
+   "first_name": "Juna",
+   "sex": "female",
+   "age": 60,
+   "height_cm": 159,
+   "height_ft": "5'3\"",
+   "body_type": "soft rounded figure, full belly and thighs",
+   "bust": "small breasts",
+   "appearance": {
+    "hair": "black hair, low braid",
+    "eyes": "pale blue",
+    "skin": "fair skin with freckles",
+    "features": [
+     "beauty mark",
+     "freckled shoulders"
+    ]
+   },
+   "pubic_hair": "landing strip pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 60 years old, soft rounded figure, full belly and thighs, black hair, low braid, pale blue eyes, fair skin with freckles, beauty mark, freckled shoulders, small breasts",
+   "front_image": "generic_npc_dolls/Juna_NPC062/NPC062_Juna_front_nude.png",
+   "back_image": "generic_npc_dolls/Juna_NPC062/NPC062_Juna_back_nude.png"
+  },
+  {
+   "id": "NPC063",
+   "first_name": "Garrick",
+   "sex": "male",
+   "age": 29,
+   "height_cm": 175,
+   "height_ft": "5'9\"",
+   "body_type": "athletic build",
+   "bust": null,
+   "appearance": {
+    "hair": "silver-grey hair, long tied back",
+    "eyes": "green",
+    "skin": "deep brown skin",
+    "features": [
+     "crooked nose",
+     "scar on one cheek"
+    ]
+   },
+   "pubic_hair": "thick pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 29 years old, athletic build, silver-grey hair, long tied back, green eyes, deep brown skin, crooked nose, scar on one cheek",
+   "front_image": "generic_npc_dolls/Garrick_NPC063/NPC063_Garrick_front_nude.png",
+   "back_image": "generic_npc_dolls/Garrick_NPC063/NPC063_Garrick_back_nude.png"
+  },
+  {
+   "id": "NPC064",
+   "first_name": "Isolde",
+   "sex": "female",
+   "age": 49,
+   "height_cm": 155,
+   "height_ft": "5'1\"",
+   "body_type": "tall slender build with long limbs",
+   "bust": "medium breasts",
+   "appearance": {
+    "hair": "reddish-brown hair, pixie cut",
+    "eyes": "green",
+    "skin": "very dark brown skin",
+    "features": [
+     "nose stud",
+     "laugh lines"
+    ]
+   },
+   "pubic_hair": "hairless pubic area",
+   "has_pubic_hair": false,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 49 years old, tall slender build with long limbs, reddish-brown hair, pixie cut, green eyes, very dark brown skin, nose stud, laugh lines, medium breasts",
+   "front_image": "generic_npc_dolls/Isolde_NPC064/NPC064_Isolde_front_nude.png",
+   "back_image": "generic_npc_dolls/Isolde_NPC064/NPC064_Isolde_back_nude.png"
+  },
+  {
+   "id": "NPC065",
+   "first_name": "Gareth",
+   "sex": "male",
+   "age": 52,
+   "height_cm": 182,
+   "height_ft": "5'12\"",
+   "body_type": "broad deep chest, thick torso",
+   "bust": null,
+   "appearance": {
+    "hair": "bright red hair, short crop",
+    "eyes": "amber",
+    "skin": "light beige Mediterranean skin",
+    "features": [
+     "goatee",
+     "clean-shaven"
+    ]
+   },
+   "pubic_hair": "trimmed pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 52 years old, broad deep chest, thick torso, bright red hair, short crop, amber eyes, light beige Mediterranean skin, goatee, clean-shaven",
+   "front_image": "generic_npc_dolls/Gareth_NPC065/NPC065_Gareth_front_nude.png",
+   "back_image": "generic_npc_dolls/Gareth_NPC065/NPC065_Gareth_back_nude.png"
+  },
+  {
+   "id": "NPC066",
+   "first_name": "Ottilie",
+   "sex": "female",
+   "age": 62,
+   "height_cm": 170,
+   "height_ft": "5'7\"",
+   "body_type": "full figure, wide hips, thick thighs",
+   "bust": "medium breasts",
+   "appearance": {
+    "hair": "dark brown hair, asymmetric bob",
+    "eyes": "grey",
+    "skin": "light beige Mediterranean skin",
+    "features": [
+     "small tattoo on one hip",
+     "thick lashes"
+    ]
+   },
+   "pubic_hair": "landing strip pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 62 years old, full figure, wide hips, thick thighs, dark brown hair, asymmetric bob, grey eyes, light beige Mediterranean skin, small tattoo on one hip, thick lashes, medium breasts",
+   "front_image": "generic_npc_dolls/Ottilie_NPC066/NPC066_Ottilie_front_nude.png",
+   "back_image": "generic_npc_dolls/Ottilie_NPC066/NPC066_Ottilie_back_nude.png"
+  },
+  {
+   "id": "NPC067",
+   "first_name": "Leif",
+   "sex": "male",
+   "age": 53,
+   "height_cm": 190,
+   "height_ft": "6'3\"",
+   "body_type": "thin build with long limbs",
+   "bust": null,
+   "appearance": {
+    "hair": "light reddish-blonde hair, undercut",
+    "eyes": "dark brown",
+    "skin": "light beige Mediterranean skin",
+    "features": [
+     "stubble",
+     "scar on one cheek"
+    ]
+   },
+   "pubic_hair": "trimmed pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 53 years old, thin build with long limbs, light reddish-blonde hair, undercut, dark brown eyes, light beige Mediterranean skin, stubble, scar on one cheek",
+   "front_image": "generic_npc_dolls/Leif_NPC067/NPC067_Leif_front_nude.png",
+   "back_image": "generic_npc_dolls/Leif_NPC067/NPC067_Leif_back_nude.png"
+  },
+  {
+   "id": "NPC068",
+   "first_name": "Thane",
+   "sex": "male",
+   "age": 62,
+   "height_cm": 174,
+   "height_ft": "5'9\"",
+   "body_type": "thick compact build, wide frame",
+   "bust": null,
+   "appearance": {
+    "hair": "bright red hair, buzz cut",
+    "eyes": "grey",
+    "skin": "very dark brown skin",
+    "features": [
+     "full beard",
+     "crooked nose"
+    ]
+   },
+   "pubic_hair": "trimmed pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 62 years old, thick compact build, wide frame, bright red hair, buzz cut, grey eyes, very dark brown skin, full beard, crooked nose",
+   "front_image": "generic_npc_dolls/Thane_NPC068/NPC068_Thane_front_nude.png",
+   "back_image": "generic_npc_dolls/Thane_NPC068/NPC068_Thane_back_nude.png"
+  },
+  {
+   "id": "NPC069",
+   "first_name": "Elowen",
+   "sex": "female",
+   "age": 36,
+   "height_cm": 172,
+   "height_ft": "5'8\"",
+   "body_type": "toned fit build",
+   "bust": "large breasts",
+   "appearance": {
+    "hair": "golden blonde hair, asymmetric bob",
+    "eyes": "brown",
+    "skin": "light beige Mediterranean skin",
+    "features": [
+     "rosy cheeks",
+     "nose stud"
+    ]
+   },
+   "pubic_hair": "landing strip pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 36 years old, toned fit build, golden blonde hair, asymmetric bob, brown eyes, light beige Mediterranean skin, rosy cheeks, nose stud, large breasts",
+   "front_image": "generic_npc_dolls/Elowen_NPC069/NPC069_Elowen_front_nude.png",
+   "back_image": "generic_npc_dolls/Elowen_NPC069/NPC069_Elowen_back_nude.png"
+  },
+  {
+   "id": "NPC070",
+   "first_name": "Viktor",
+   "sex": "male",
+   "age": 39,
+   "height_cm": 181,
+   "height_ft": "5'11\"",
+   "body_type": "lean build",
+   "bust": null,
+   "appearance": {
+    "hair": "bald",
+    "eyes": "brown",
+    "skin": "warm golden-brown skin",
+    "features": [
+     "thick eyebrows",
+     "crooked nose"
+    ]
+   },
+   "pubic_hair": "trimmed pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 39 years old, lean build, bald, brown eyes, warm golden-brown skin, thick eyebrows, crooked nose",
+   "front_image": "generic_npc_dolls/Viktor_NPC070/NPC070_Viktor_front_nude.png",
+   "back_image": "generic_npc_dolls/Viktor_NPC070/NPC070_Viktor_back_nude.png"
+  },
+  {
+   "id": "NPC071",
+   "first_name": "Orin",
+   "sex": "male",
+   "age": 46,
+   "height_cm": 182,
+   "height_ft": "5'12\"",
+   "body_type": "muscular build",
+   "bust": null,
+   "appearance": {
+    "hair": "bright red hair, curly short",
+    "eyes": "amber",
+    "skin": "very pale skin",
+    "features": [
+     "full beard",
+     "square jaw"
+    ]
+   },
+   "pubic_hair": "thick pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 46 years old, muscular build, bright red hair, curly short, amber eyes, very pale skin, full beard, square jaw",
+   "front_image": "generic_npc_dolls/Orin_NPC071/NPC071_Orin_front_nude.png",
+   "back_image": "generic_npc_dolls/Orin_NPC071/NPC071_Orin_back_nude.png"
+  },
+  {
+   "id": "NPC072",
+   "first_name": "Dorian",
+   "sex": "male",
+   "age": 29,
+   "height_cm": 180,
+   "height_ft": "5'11\"",
+   "body_type": "average build with a soft belly",
+   "bust": null,
+   "appearance": {
+    "hair": "silver-grey hair, shoulder-length",
+    "eyes": "hazel",
+    "skin": "fair skin with freckles",
+    "features": [
+     "fine wrinkles at the corners of the eyes",
+     "goatee"
+    ]
+   },
+   "pubic_hair": "trimmed pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 29 years old, average build with a soft belly, silver-grey hair, shoulder-length, hazel eyes, fair skin with freckles, fine wrinkles at the corners of the eyes, goatee",
+   "front_image": "generic_npc_dolls/Dorian_NPC072/NPC072_Dorian_front_nude.png",
+   "back_image": "generic_npc_dolls/Dorian_NPC072/NPC072_Dorian_back_nude.png"
+  },
+  {
+   "id": "NPC073",
+   "first_name": "Hestia",
+   "sex": "female",
+   "age": 29,
+   "height_cm": 163,
+   "height_ft": "5'4\"",
+   "body_type": "small slim frame",
+   "bust": "medium breasts",
+   "appearance": {
+    "hair": "bright red hair, bob",
+    "eyes": "brown",
+    "skin": "warm golden-brown skin",
+    "features": [
+     "laugh lines",
+     "space between front teeth"
+    ]
+   },
+   "pubic_hair": "hairless pubic area",
+   "has_pubic_hair": false,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 29 years old, small slim frame, bright red hair, bob, brown eyes, warm golden-brown skin, laugh lines, space between front teeth, medium breasts",
+   "front_image": "generic_npc_dolls/Hestia_NPC073/NPC073_Hestia_front_nude.png",
+   "back_image": "generic_npc_dolls/Hestia_NPC073/NPC073_Hestia_back_nude.png"
+  },
+  {
+   "id": "NPC074",
+   "first_name": "Aldric",
+   "sex": "male",
+   "age": 36,
+   "height_cm": 184,
+   "height_ft": "6'0\"",
+   "body_type": "slim build",
+   "bust": null,
+   "appearance": {
+    "hair": "dyed light purple hair, shoulder-length",
+    "eyes": "brown",
+    "skin": "light tan Mediterranean skin",
+    "features": [
+     "clean-shaven",
+     "fine wrinkles at the corners of the eyes"
+    ]
+   },
+   "pubic_hair": "trimmed pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 36 years old, slim build, dyed light purple hair, shoulder-length, brown eyes, light tan Mediterranean skin, clean-shaven, fine wrinkles at the corners of the eyes",
+   "front_image": "generic_npc_dolls/Aldric_NPC074/NPC074_Aldric_front_nude.png",
+   "back_image": "generic_npc_dolls/Aldric_NPC074/NPC074_Aldric_back_nude.png"
+  },
+  {
+   "id": "NPC075",
+   "first_name": "Quill",
+   "sex": "male",
+   "age": 51,
+   "height_cm": 179,
+   "height_ft": "5'10\"",
+   "body_type": "muscular build",
+   "bust": null,
+   "appearance": {
+    "hair": "reddish-brown hair, braided long",
+    "eyes": "hazel",
+    "skin": "fair skin",
+    "features": [
+     "square jaw",
+     "clean-shaven"
+    ]
+   },
+   "pubic_hair": "thick pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 51 years old, muscular build, reddish-brown hair, braided long, hazel eyes, fair skin, square jaw, clean-shaven",
+   "front_image": "generic_npc_dolls/Quill_NPC075/NPC075_Quill_front_nude.png",
+   "back_image": "generic_npc_dolls/Quill_NPC075/NPC075_Quill_back_nude.png"
+  },
+  {
+   "id": "NPC076",
+   "first_name": "Cosima",
+   "sex": "female",
+   "age": 53,
+   "height_cm": 168,
+   "height_ft": "5'6\"",
+   "body_type": "soft rounded figure, full belly and thighs",
+   "bust": "medium breasts",
+   "appearance": {
+    "hair": "platinum blonde hair, asymmetric bob",
+    "eyes": "brown",
+    "skin": "light beige Mediterranean skin",
+    "features": [
+     "beauty mark",
+     "rosy cheeks"
+    ]
+   },
+   "pubic_hair": "natural pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 53 years old, soft rounded figure, full belly and thighs, platinum blonde hair, asymmetric bob, brown eyes, light beige Mediterranean skin, beauty mark, rosy cheeks, medium breasts",
+   "front_image": "generic_npc_dolls/Cosima_NPC076/NPC076_Cosima_front_nude.png",
+   "back_image": "generic_npc_dolls/Cosima_NPC076/NPC076_Cosima_back_nude.png"
+  },
+  {
+   "id": "NPC077",
+   "first_name": "Helka",
+   "sex": "female",
+   "age": 21,
+   "height_cm": 150,
+   "height_ft": "4'11\"",
+   "body_type": "full bust and full hips with a narrow waist",
+   "bust": "large breasts",
+   "appearance": {
+    "hair": "golden blonde hair, long wavy",
+    "eyes": "brown",
+    "skin": "medium brown skin",
+    "features": [
+     "nose stud",
+     "small tattoo on one hip"
+    ]
+   },
+   "pubic_hair": "hairless pubic area",
+   "has_pubic_hair": false,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 21 years old, full bust and full hips with a narrow waist, golden blonde hair, long wavy, brown eyes, medium brown skin, nose stud, small tattoo on one hip, large breasts",
+   "front_image": "generic_npc_dolls/Helka_NPC077/NPC077_Helka_front_nude.png",
+   "back_image": "generic_npc_dolls/Helka_NPC077/NPC077_Helka_back_nude.png"
+  },
+  {
+   "id": "NPC078",
+   "first_name": "Sigrid",
+   "sex": "female",
+   "age": 42,
+   "height_cm": 174,
+   "height_ft": "5'9\"",
+   "body_type": "small slim frame",
+   "bust": "small breasts",
+   "appearance": {
+    "hair": "bright red hair, bob",
+    "eyes": "violet",
+    "skin": "deep brown skin",
+    "features": [
+     "space between front teeth",
+     "full lips"
+    ]
+   },
+   "pubic_hair": "hairless pubic area",
+   "has_pubic_hair": false,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 42 years old, small slim frame, bright red hair, bob, violet eyes, deep brown skin, space between front teeth, full lips, small breasts",
+   "front_image": "generic_npc_dolls/Sigrid_NPC078/NPC078_Sigrid_front_nude.png",
+   "back_image": "generic_npc_dolls/Sigrid_NPC078/NPC078_Sigrid_back_nude.png"
+  },
+  {
+   "id": "NPC079",
+   "first_name": "Giselle",
+   "sex": "female",
+   "age": 26,
+   "height_cm": 161,
+   "height_ft": "5'3\"",
+   "body_type": "full figure, wide hips, thick thighs",
+   "bust": "large breasts",
+   "appearance": {
+    "hair": "ash brown hair, double bun hairstyle",
+    "eyes": "green",
+    "skin": "light beige Mediterranean skin",
+    "features": [
+     "full lips",
+     "nose stud"
+    ]
+   },
+   "pubic_hair": "hairless pubic area",
+   "has_pubic_hair": false,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 26 years old, full figure, wide hips, thick thighs, ash brown hair, double bun hairstyle, green eyes, light beige Mediterranean skin, full lips, nose stud, large breasts",
+   "front_image": "generic_npc_dolls/Giselle_NPC079/NPC079_Giselle_front_nude.png",
+   "back_image": "generic_npc_dolls/Giselle_NPC079/NPC079_Giselle_back_nude.png"
+  },
+  {
+   "id": "NPC080",
+   "first_name": "Jorin",
+   "sex": "male",
+   "age": 64,
+   "height_cm": 189,
+   "height_ft": "6'2\"",
+   "body_type": "slim build",
+   "bust": null,
+   "appearance": {
+    "hair": "dark brown hair, messy medium",
+    "eyes": "brown",
+    "skin": "fair skin",
+    "features": [
+     "full beard",
+     "stubble"
+    ]
+   },
+   "pubic_hair": "natural pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 64 years old, slim build, dark brown hair, messy medium, brown eyes, fair skin, full beard, stubble",
+   "front_image": "generic_npc_dolls/Jorin_NPC080/NPC080_Jorin_front_nude.png",
+   "back_image": "generic_npc_dolls/Jorin_NPC080/NPC080_Jorin_back_nude.png"
+  },
+  {
+   "id": "NPC081",
+   "first_name": "Willa",
+   "sex": "female",
+   "age": 57,
+   "height_cm": 176,
+   "height_ft": "5'9\"",
+   "body_type": "athletic build",
+   "bust": "small breasts",
+   "appearance": {
+    "hair": "golden blonde hair, pixie cut",
+    "eyes": "violet",
+    "skin": "very pale skin",
+    "features": [
+     "thick lashes",
+     "freckled shoulders"
+    ]
+   },
+   "pubic_hair": "hairless pubic area",
+   "has_pubic_hair": false,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 57 years old, athletic build, golden blonde hair, pixie cut, violet eyes, very pale skin, thick lashes, freckled shoulders, small breasts",
+   "front_image": "generic_npc_dolls/Willa_NPC081/NPC081_Willa_front_nude.png",
+   "back_image": "generic_npc_dolls/Willa_NPC081/NPC081_Willa_back_nude.png"
+  },
+  {
+   "id": "NPC082",
+   "first_name": "Odette",
+   "sex": "female",
+   "age": 54,
+   "height_cm": 163,
+   "height_ft": "5'4\"",
+   "body_type": "slender build",
+   "bust": "medium breasts",
+   "appearance": {
+    "hair": "light reddish-blonde hair, side-swept long",
+    "eyes": "pale blue",
+    "skin": "tanned skin",
+    "features": [
+     "laugh lines",
+     "freckled shoulders"
+    ]
+   },
+   "pubic_hair": "natural pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 54 years old, slender build, light reddish-blonde hair, side-swept long, pale blue eyes, tanned skin, laugh lines, freckled shoulders, medium breasts",
+   "front_image": "generic_npc_dolls/Odette_NPC082/NPC082_Odette_front_nude.png",
+   "back_image": "generic_npc_dolls/Odette_NPC082/NPC082_Odette_back_nude.png"
+  },
+  {
+   "id": "NPC083",
+   "first_name": "Isidor",
+   "sex": "male",
+   "age": 62,
+   "height_cm": 191,
+   "height_ft": "6'3\"",
+   "body_type": "broad deep chest, thick torso",
+   "bust": null,
+   "appearance": {
+    "hair": "ash brown hair, short crop",
+    "eyes": "green",
+    "skin": "warm golden-brown skin",
+    "features": [
+     "tattoos on both forearms",
+     "goatee"
+    ]
+   },
+   "pubic_hair": "trimmed pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 62 years old, broad deep chest, thick torso, ash brown hair, short crop, green eyes, warm golden-brown skin, tattoos on both forearms, goatee",
+   "front_image": "generic_npc_dolls/Isidor_NPC083/NPC083_Isidor_front_nude.png",
+   "back_image": "generic_npc_dolls/Isidor_NPC083/NPC083_Isidor_back_nude.png"
+  },
+  {
+   "id": "NPC084",
+   "first_name": "Fenwick",
+   "sex": "male",
+   "age": 64,
+   "height_cm": 177,
+   "height_ft": "5'10\"",
+   "body_type": "muscular build",
+   "bust": null,
+   "appearance": {
+    "hair": "white hair, long tied back",
+    "eyes": "dark brown",
+    "skin": "tanned skin",
+    "features": [
+     "tattoos on both forearms",
+     "moustache"
+    ]
+   },
+   "pubic_hair": "natural pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 64 years old, muscular build, white hair, long tied back, dark brown eyes, tanned skin, tattoos on both forearms, moustache",
+   "front_image": "generic_npc_dolls/Fenwick_NPC084/NPC084_Fenwick_front_nude.png",
+   "back_image": "generic_npc_dolls/Fenwick_NPC084/NPC084_Fenwick_back_nude.png"
+  },
+  {
+   "id": "NPC085",
+   "first_name": "Kesia",
+   "sex": "female",
+   "age": 52,
+   "height_cm": 155,
+   "height_ft": "5'1\"",
+   "body_type": "small slim frame",
+   "bust": "medium breasts",
+   "appearance": {
+    "hair": "light reddish-blonde hair, bob",
+    "eyes": "amber",
+    "skin": "light tan Mediterranean skin",
+    "features": [
+     "full lips",
+     "thick lashes"
+    ]
+   },
+   "pubic_hair": "trimmed pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 52 years old, small slim frame, light reddish-blonde hair, bob, amber eyes, light tan Mediterranean skin, full lips, thick lashes, medium breasts",
+   "front_image": "generic_npc_dolls/Kesia_NPC085/NPC085_Kesia_front_nude.png",
+   "back_image": "generic_npc_dolls/Kesia_NPC085/NPC085_Kesia_back_nude.png"
+  },
+  {
+   "id": "NPC086",
+   "first_name": "Evander",
+   "sex": "male",
+   "age": 57,
+   "height_cm": 181,
+   "height_ft": "5'11\"",
+   "body_type": "athletic build",
+   "bust": null,
+   "appearance": {
+    "hair": "dyed teal hair, shoulder-length",
+    "eyes": "pale blue",
+    "skin": "fair skin",
+    "features": [
+     "moustache",
+     "square jaw"
+    ]
+   },
+   "pubic_hair": "trimmed pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 57 years old, athletic build, dyed teal hair, shoulder-length, pale blue eyes, fair skin, moustache, square jaw",
+   "front_image": "generic_npc_dolls/Evander_NPC086/NPC086_Evander_front_nude.png",
+   "back_image": "generic_npc_dolls/Evander_NPC086/NPC086_Evander_back_nude.png"
+  },
+  {
+   "id": "NPC087",
+   "first_name": "Niles",
+   "sex": "male",
+   "age": 51,
+   "height_cm": 191,
+   "height_ft": "6'3\"",
+   "body_type": "thin build with long limbs",
+   "bust": null,
+   "appearance": {
+    "hair": "dyed light purple hair, long tied back",
+    "eyes": "violet",
+    "skin": "deep brown skin",
+    "features": [
+     "scar on one cheek",
+     "thick eyebrows"
+    ]
+   },
+   "pubic_hair": "thick pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 51 years old, thin build with long limbs, dyed light purple hair, long tied back, violet eyes, deep brown skin, scar on one cheek, thick eyebrows",
+   "front_image": "generic_npc_dolls/Niles_NPC087/NPC087_Niles_front_nude.png",
+   "back_image": "generic_npc_dolls/Niles_NPC087/NPC087_Niles_back_nude.png"
+  },
+  {
+   "id": "NPC088",
+   "first_name": "Zelie",
+   "sex": "female",
+   "age": 53,
+   "height_cm": 174,
+   "height_ft": "5'9\"",
+   "body_type": "muscular build",
+   "bust": "small breasts",
+   "appearance": {
+    "hair": "light reddish-blonde hair, shoulder-length straight",
+    "eyes": "brown",
+    "skin": "light beige Mediterranean skin",
+    "features": [
+     "dimples",
+     "freckled shoulders"
+    ]
+   },
+   "pubic_hair": "natural pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 53 years old, muscular build, light reddish-blonde hair, shoulder-length straight, brown eyes, light beige Mediterranean skin, dimples, freckled shoulders, small breasts",
+   "front_image": "generic_npc_dolls/Zelie_NPC088/NPC088_Zelie_front_nude.png",
+   "back_image": "generic_npc_dolls/Zelie_NPC088/NPC088_Zelie_back_nude.png"
+  },
+  {
+   "id": "NPC089",
+   "first_name": "Cormac",
+   "sex": "male",
+   "age": 58,
+   "height_cm": 177,
+   "height_ft": "5'10\"",
+   "body_type": "broad shoulders, thick heavy torso",
+   "bust": null,
+   "appearance": {
+    "hair": "white hair, receding short",
+    "eyes": "grey",
+    "skin": "warm golden-brown skin",
+    "features": [
+     "earring in one ear",
+     "stubble"
+    ]
+   },
+   "pubic_hair": "trimmed pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 58 years old, broad shoulders, thick heavy torso, white hair, receding short, grey eyes, warm golden-brown skin, earring in one ear, stubble",
+   "front_image": "generic_npc_dolls/Cormac_NPC089/NPC089_Cormac_front_nude.png",
+   "back_image": "generic_npc_dolls/Cormac_NPC089/NPC089_Cormac_back_nude.png"
+  },
+  {
+   "id": "NPC090",
+   "first_name": "Wren",
+   "sex": "female",
+   "age": 32,
+   "height_cm": 172,
+   "height_ft": "5'8\"",
+   "body_type": "athletic build",
+   "bust": "small breasts",
+   "appearance": {
+    "hair": "silver-grey hair, loose bun hairstyle",
+    "eyes": "grey",
+    "skin": "tanned skin",
+    "features": [
+     "nose stud",
+     "freckled shoulders"
+    ]
+   },
+   "pubic_hair": "hairless pubic area",
+   "has_pubic_hair": false,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 32 years old, athletic build, silver-grey hair, loose bun hairstyle, grey eyes, tanned skin, nose stud, freckled shoulders, small breasts",
+   "front_image": "generic_npc_dolls/Wren_NPC090/NPC090_Wren_front_nude.png",
+   "back_image": "generic_npc_dolls/Wren_NPC090/NPC090_Wren_back_nude.png"
+  },
+  {
+   "id": "NPC091",
+   "first_name": "Cassius",
+   "sex": "male",
+   "age": 60,
+   "height_cm": 178,
+   "height_ft": "5'10\"",
+   "body_type": "slim build",
+   "bust": null,
+   "appearance": {
+    "hair": "dyed teal hair, short crop",
+    "eyes": "grey",
+    "skin": "medium brown skin",
+    "features": [
+     "goatee",
+     "moustache"
+    ]
+   },
+   "pubic_hair": "trimmed pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 60 years old, slim build, dyed teal hair, short crop, grey eyes, medium brown skin, goatee, moustache",
+   "front_image": "generic_npc_dolls/Cassius_NPC091/NPC091_Cassius_front_nude.png",
+   "back_image": "generic_npc_dolls/Cassius_NPC091/NPC091_Cassius_back_nude.png"
+  },
+  {
+   "id": "NPC092",
+   "first_name": "Milo",
+   "sex": "male",
+   "age": 64,
+   "height_cm": 183,
+   "height_ft": "6'0\"",
+   "body_type": "thick compact build, wide frame",
+   "bust": null,
+   "appearance": {
+    "hair": "ash brown hair, curly short",
+    "eyes": "green",
+    "skin": "medium brown skin",
+    "features": [
+     "tattoos on both forearms",
+     "moustache"
+    ]
+   },
+   "pubic_hair": "thick pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 64 years old, thick compact build, wide frame, ash brown hair, curly short, green eyes, medium brown skin, tattoos on both forearms, moustache",
+   "front_image": "generic_npc_dolls/Milo_NPC092/NPC092_Milo_front_nude.png",
+   "back_image": "generic_npc_dolls/Milo_NPC092/NPC092_Milo_back_nude.png"
+  },
+  {
+   "id": "NPC093",
+   "first_name": "Ursa",
+   "sex": "female",
+   "age": 34,
+   "height_cm": 158,
+   "height_ft": "5'2\"",
+   "body_type": "slim build",
+   "bust": "medium breasts",
+   "appearance": {
+    "hair": "ash brown hair, shoulder-length straight",
+    "eyes": "dark brown",
+    "skin": "deep brown skin",
+    "features": [
+     "space between front teeth",
+     "laugh lines"
+    ]
+   },
+   "pubic_hair": "landing strip pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "age_presentation": "mature adult, adult face with defined cheekbones and jaw, faint lines around the eyes, fully adult proportions",
+   "prompt_tags": "adult woman, 34 years old, mature adult, adult face with defined cheekbones and jaw, faint lines around the eyes, fully adult proportions, slim build, ash brown hair, shoulder-length straight, dark brown eyes, deep brown skin, space between front teeth, laugh lines, medium breasts",
+   "front_image": "generic_npc_dolls/Ursa_NPC093/NPC093_Ursa_front_nude.png",
+   "back_image": "generic_npc_dolls/Ursa_NPC093/NPC093_Ursa_back_nude.png"
+  },
+  {
+   "id": "NPC094",
+   "first_name": "Desmond",
+   "sex": "male",
+   "age": 24,
+   "height_cm": 186,
+   "height_ft": "6'1\"",
+   "body_type": "muscular build",
+   "bust": null,
+   "appearance": {
+    "hair": "black hair, undercut",
+    "eyes": "blue",
+    "skin": "fair skin with freckles",
+    "features": [
+     "earring in one ear",
+     "scar on one cheek"
+    ]
+   },
+   "pubic_hair": "thick pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 24 years old, muscular build, black hair, undercut, blue eyes, fair skin with freckles, earring in one ear, scar on one cheek",
+   "front_image": "generic_npc_dolls/Desmond_NPC094/NPC094_Desmond_front_nude.png",
+   "back_image": "generic_npc_dolls/Desmond_NPC094/NPC094_Desmond_back_nude.png"
+  },
+  {
+   "id": "NPC095",
+   "first_name": "Barnaby",
+   "sex": "male",
+   "age": 42,
+   "height_cm": 187,
+   "height_ft": "6'2\"",
+   "body_type": "muscular build",
+   "bust": null,
+   "appearance": {
+    "hair": "grey-streaked black hair, messy medium",
+    "eyes": "pale blue",
+    "skin": "fair skin",
+    "features": [
+     "tattoos on both forearms",
+     "square jaw"
+    ]
+   },
+   "pubic_hair": "natural pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 42 years old, muscular build, grey-streaked black hair, messy medium, pale blue eyes, fair skin, tattoos on both forearms, square jaw",
+   "front_image": "generic_npc_dolls/Barnaby_NPC095/NPC095_Barnaby_front_nude.png",
+   "back_image": "generic_npc_dolls/Barnaby_NPC095/NPC095_Barnaby_back_nude.png"
+  },
+  {
+   "id": "NPC096",
+   "first_name": "Clio",
+   "sex": "female",
+   "age": 65,
+   "height_cm": 160,
+   "height_ft": "5'3\"",
+   "body_type": "curvy figure, rounded hips",
+   "bust": "medium breasts",
+   "appearance": {
+    "hair": "black hair, asymmetric bob",
+    "eyes": "hazel",
+    "skin": "fair skin with freckles",
+    "features": [
+     "dimples",
+     "nose stud"
+    ]
+   },
+   "pubic_hair": "natural pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 65 years old, curvy figure, rounded hips, black hair, asymmetric bob, hazel eyes, fair skin with freckles, dimples, nose stud, medium breasts",
+   "front_image": "generic_npc_dolls/Clio_NPC096/NPC096_Clio_front_nude.png",
+   "back_image": "generic_npc_dolls/Clio_NPC096/NPC096_Clio_back_nude.png"
+  },
+  {
+   "id": "NPC097",
+   "first_name": "Romilly",
+   "sex": "female",
+   "age": 30,
+   "height_cm": 155,
+   "height_ft": "5'1\"",
+   "body_type": "wide hips and full thighs, narrow shoulders",
+   "bust": "small breasts",
+   "appearance": {
+    "hair": "golden blonde hair, high ponytail",
+    "eyes": "blue",
+    "skin": "very pale skin",
+    "features": [
+     "space between front teeth",
+     "full lips"
+    ]
+   },
+   "pubic_hair": "natural pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 30 years old, wide hips and full thighs, narrow shoulders, golden blonde hair, high ponytail, blue eyes, very pale skin, space between front teeth, full lips, small breasts",
+   "front_image": "generic_npc_dolls/Romilly_NPC097/NPC097_Romilly_front_nude.png",
+   "back_image": "generic_npc_dolls/Romilly_NPC097/NPC097_Romilly_back_nude.png"
+  },
+  {
+   "id": "NPC098",
+   "first_name": "Amara",
+   "sex": "female",
+   "age": 54,
+   "height_cm": 170,
+   "height_ft": "5'7\"",
+   "body_type": "small slim frame",
+   "bust": "large breasts",
+   "appearance": {
+    "hair": "glossy blue-black hair, low braid",
+    "eyes": "grey",
+    "skin": "fair skin",
+    "features": [
+     "dimples",
+     "beauty mark"
+    ]
+   },
+   "pubic_hair": "natural pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult woman, 54 years old, small slim frame, glossy blue-black hair, low braid, grey eyes, fair skin, dimples, beauty mark, large breasts",
+   "front_image": "generic_npc_dolls/Amara_NPC098/NPC098_Amara_front_nude.png",
+   "back_image": "generic_npc_dolls/Amara_NPC098/NPC098_Amara_back_nude.png"
+  },
+  {
+   "id": "NPC099",
+   "first_name": "Jasper",
+   "sex": "male",
+   "age": 49,
+   "height_cm": 186,
+   "height_ft": "6'1\"",
+   "body_type": "muscular build",
+   "bust": null,
+   "appearance": {
+    "hair": "ash brown hair, braided long",
+    "eyes": "green",
+    "skin": "fair skin",
+    "features": [
+     "square jaw",
+     "moustache"
+    ]
+   },
+   "pubic_hair": "thick pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 49 years old, muscular build, ash brown hair, braided long, green eyes, fair skin, square jaw, moustache",
+   "front_image": "generic_npc_dolls/Jasper_NPC099/NPC099_Jasper_front_nude.png",
+   "back_image": "generic_npc_dolls/Jasper_NPC099/NPC099_Jasper_back_nude.png"
+  },
+  {
+   "id": "NPC100",
+   "first_name": "Roderic",
+   "sex": "male",
+   "age": 30,
+   "height_cm": 183,
+   "height_ft": "6'0\"",
+   "body_type": "thin build with long limbs",
+   "bust": null,
+   "appearance": {
+    "hair": "golden blonde hair, short crop",
+    "eyes": "pale blue",
+    "skin": "fair skin with freckles",
+    "features": [
+     "square jaw",
+     "tattoos on both forearms"
+    ]
+   },
+   "pubic_hair": "thick pubic hair",
+   "has_pubic_hair": true,
+   "notes": "adult background NPC; heights barefoot",
+   "prompt_tags": "adult man, 30 years old, thin build with long limbs, golden blonde hair, short crop, pale blue eyes, fair skin with freckles, square jaw, tattoos on both forearms",
+   "front_image": "generic_npc_dolls/Roderic_NPC100/NPC100_Roderic_front_nude.png",
+   "back_image": "generic_npc_dolls/Roderic_NPC100/NPC100_Roderic_back_nude.png"
+  }
+ ]
+}

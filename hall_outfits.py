@@ -93,6 +93,16 @@ class OutfitError(ValueError):
     """Raised when the requested constraints cannot be met from the data."""
 
 
+def body_retain_clause(sex: str, body_type: str) -> str:
+    """Early positive-prompt clause so the body is not restyled to fit the outfit.
+    Empty body_type returns '' (prompt unchanged). Pronoun follows the resolved sex."""
+    bt = " ".join(str(body_type or "").split())
+    if not bt:
+        return ""
+    pronoun = {"male": "his", "female": "her"}.get(sex, "their")
+    return f"retain {pronoun} {bt} body type and proportions"
+
+
 def file_md5(path: str) -> str:
     h = hashlib.md5()
     with open(path, "rb") as f:
@@ -447,7 +457,7 @@ class HallOutfitGenerator:
     # ---------------- main entry ----------------
     def generate(self, seed: int, sex: str = "random", reveal_min: int = 0, reveal_max: int = 3,
                  palette_lock=None, exclude_presets: bool = True, preset_match: str = "exact",
-                 locks: Optional[dict] = None, max_attempts: int = 500) -> dict:
+                 locks: Optional[dict] = None, max_attempts: int = 500, body_type: str = "") -> dict:
         seed = int(seed)
         reveal_min, reveal_max = int(reveal_min), int(reveal_max)
         if not (0 <= reveal_min <= 3 and 0 <= reveal_max <= 3):
@@ -500,7 +510,7 @@ class HallOutfitGenerator:
             if exclude_presets and pid:
                 continue
             return self._render(seed, attempt, sex, entry, chosen, pid, palette_lock,
-                                exclude_presets, preset_match, reveal_min, reveal_max)
+                                exclude_presets, preset_match, reveal_min, reveal_max, body_type)
         raise OutfitError(f"cannot build a {sex} outfit after {max_attempts} rerolls: "
                           f"every remaining {sex} outfit duplicates a named courtier preset; "
                           f"turn exclude_presets off or loosen the locks")
@@ -591,8 +601,12 @@ class HallOutfitGenerator:
         return " ".join(kept)
 
     def _render(self, seed, attempt, sex, entry, chosen, pid, palette_lock, exclude_presets,
-                preset_match, rmin, rmax):
+                preset_match, rmin, rmax, body_type=""):
         frags = ["man, formal hall courtier" if sex == "male" else "woman, formal hall courtier"]
+        clause = body_retain_clause(sex, body_type)
+        if clause:
+            frags.append(clause)
+        kept_body = " ".join(str(body_type or "").split())
         for slot in self.d["prompt_assembly"]["order"]:
             v = chosen.get(slot)
             entries = v if isinstance(v, list) else ([v] if v else [])
@@ -620,6 +634,7 @@ class HallOutfitGenerator:
             "seed": seed,
             "attempt": attempt,
             "sex": sex,
+            "body_type": kept_body,
             "reveal": entry["reveal"],
             "reveal_range_requested": [rmin, rmax],
             "silhouette": entry["silhouette"],

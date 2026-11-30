@@ -1,6 +1,6 @@
 # Hall NPC nodes (Eternal Bloom) — ComfyUI custom node pack
 
-Four nodes, all under `Eternal Bloom/Hall NPC`: **Hall NPC Outfit Generator**, **Hall String Set (10)**, **Hall String Set Picker**, **Hall Load Image By Path**. Built so one big subgraph can be run 100 times with an incrementing INT for an NPC100 list.
+Five nodes, all under `Eternal Bloom/Hall NPC`: **Hall NPC Outfit Generator**, **Hall NPC Roster (JSON)**, **Hall String Set (10)**, **Hall String Set Picker**, **Hall Load Image By Path**. Built so one big subgraph can be run 100 times with an incrementing INT for an NPC100 list.
 
 ## Hall NPC Outfit Generator
 
@@ -39,7 +39,8 @@ that directory and do not assume the name `comfy_hall_npc_outfits`.
 |---|---|---|---|
 | seed | INT | 0 | Deterministic. Same seed + inputs = same outfit. |
 | sex | male / female / random | random | Random picks per seed among the sexes that can satisfy the other inputs. |
-| sex_override | STRING socket | unconnected | Wire input (`forceInput`, no widget). If connected and non-blank after trim and lowercase, overrides `sex`. Accepted: `male`, `female`, `random`, and the aliases `m`, `f`, `man`, `woman`, `men`, `women`. Anything else raises an error listing those values. Blank or unconnected keeps the dropdown. The sex actually used is `outfit_json`'s `sex` (`random` resolves to `male` or `female` for that seed). |
+| sex_override | STRING socket | unconnected | Wire input (`forceInput`, no widget). If connected and non-blank after trim and lowercase, overrides `sex`. Accepted: `male`, `female`, `random`, and the aliases `m`, `f`, `man`, `woman`, `men`, `women`. Anything else raises an error listing those values. Blank or unconnected keeps the dropdown. The sex actually used is `outfit_json`'s `sex` (`random` resolves to `male` or `female` for that seed). Wire the roster's `sex` here. |
+| body_type | STRING | "" | If non-empty, inserted immediately after the subject lead so the body is not restyled to the outfit: `retain his/her/their [body_type] body type and proportions` (`his` for male, `her` for female, `their` otherwise, using the resolved sex). Empty leaves the positive prompt unchanged. Wire the roster's `body_type` here. Stored on `outfit_json` as `body_type`. |
 | reveal_min / reveal_max | INT 0–3 | 0 / 3 | Outfit reveal = max reveal of chosen items. Male pool spans 0–1, female 2–3. Female reveal_max 0–1 raises an error (no modest garment is invented). |
 | exclude_presets | BOOLEAN | on | Never output a C1–C9 duplicate (see below). Off allows presets (e.g. reproduce a courtier with locks). |
 | palette_lock | STRING | "" | Comma list of palette colours, e.g. `black, ivory, burgundy`. Every chosen colour (incl. garter colour) must be in it. Items with no remaining colour are skipped; contrast-collar shirt needs `white`. |
@@ -58,9 +59,9 @@ Drive `sex_override` from a list: put `female`, `male`, `random` (or the aliases
 
 | Output | Type | Content |
 |---|---|---|
-| positive | STRING | `man/woman, formal hall courtier, ...` + item prompts in `prompt_assembly.order` with colour/fabric filled. |
+| positive | STRING | `man/woman, formal hall courtier`, then (when `body_type` is set) `retain his/her [body_type] body type and proportions`, then item prompts in `prompt_assembly.order` with colour/fabric filled. |
 | negative | STRING | `negative_prompt_base` + sex negatives + tags for absent garment families (e.g. `bow tie`, `shawl`, `garter straps`), deduped. |
-| outfit_json | STRING | sex, reveal, silhouette, seed, attempt, data md5, per-slot item id/colour/fabric/garter_colour/prompt, preset_match. |
+| outfit_json | STRING | sex, body_type, reveal, silhouette, seed, attempt, data md5, per-slot item id/colour/fabric/garter_colour/prompt, preset_match. |
 
 ### Rules implemented
 
@@ -149,6 +150,18 @@ Note: an absolute path lets the graph read any image file the ComfyUI process ca
 5. Images by filename: Picker `selected` → **Hall Load Image By Path** `path` → IMAGE/MASK.
    Put the files in ComfyUI `input/` (or use absolute paths).
 
+## NPC100 batch
+
+`data/NPC100_v1.0.json` is the 100-person roster (NPC001–NPC100; md5 in `data/NPC100_v1.0.json.md5`). **Hall NPC Roster (JSON)** (`HallNPCRosterLoader`) reads it. `json_path` defaults to `data/NPC100_v1.0.json` and is resolved in this package folder first, then ComfyUI `input/`, or as an absolute path. The file is cached and reloaded when its modification time changes.
+
+1. Core **Int** (`PrimitiveInt`). Set *control after generate* to `increment` and the value to `0`.
+2. **Hall NPC Roster (JSON)**. Wire Int → `index` (wraps modulo the filtered count).
+3. **Hall NPC Outfit Generator**. Wire roster `sex` → `sex_override`, and roster `body_type` → `body_type`. The positive prompt then starts `man/woman, formal hall courtier, retain his/her [body_type] body type and proportions`, so Qwen keeps that body instead of adapting it to the clothes. Leave `body_type` empty and the outfit prompt is unchanged.
+4. One positive prompt for the image: core **Concatenate Text** (`StringConcatenate`, category `text`) joins roster `prompt_tags` (`string_a`) and the outfit `positive` (`string_b`) with delimiter `, `.
+5. Images: copy `generic_npc_dolls/` into ComfyUI `input/`, then roster `front_image` or `back_image` → **Hall Load Image By Path** `path`. With `image_root` empty those paths stay relative to `input/`.
+
+`npc_id` (wire input) selects one id, for example `NPC048`, instead of `index`. `filter_sex` and `exclude_ids` limit which entries `index` cycles through. Queue with batch count 100 so each run takes the next Int.
+
 ## Tests
 
-`python3 tests/run_all.py` (outfit generator + string sets). `HALL_N_BIG` changes the 20k-seed run.
+`python3 tests/run_all.py` (outfit generator + string sets + roster). `HALL_N_BIG` changes the 20k-seed run.

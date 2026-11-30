@@ -53,6 +53,10 @@ class HallNPCOutfitGenerator:
         optional["sex_override"] = ("STRING", {"forceInput": True, "tooltip":
             "If connected and non-blank, overrides sex. male, female, random "
             "(also m, f, man, woman, men, women). Blank uses the sex dropdown."})
+        optional["body_type"] = ("STRING", {"default": "", "multiline": False, "tooltip":
+            "Body to keep, e.g. slim. Empty leaves the positive prompt unchanged. "
+            "Non-empty adds 'retain his/her [body_type] body type and proportions' "
+            "right after the subject lead."})
         return {
             "required": {
                 "seed": ("INT", {"default": 0, "min": 0, "max": 0xFFFFFFFFFFFFFFFF}),
@@ -72,7 +76,7 @@ class HallNPCOutfitGenerator:
                    "courtier designs (C1-C9). Deterministic per seed.")
 
     def generate(self, seed, sex, reveal_min, reveal_max, exclude_presets, palette_lock="",
-                 preset_match="exact", sex_override=None, **kw):
+                 preset_match="exact", sex_override=None, body_type="", **kw):
         locks = {}
         for slot in SINGLE_SLOTS:
             iid = kw.get(f"lock_{slot}", "any")
@@ -95,7 +99,7 @@ class HallNPCOutfitGenerator:
         res = get_generator().generate(seed=seed, sex=sex, reveal_min=reveal_min, reveal_max=reveal_max,
                                        palette_lock=parse_palette(palette_lock),
                                        exclude_presets=bool(exclude_presets), preset_match=preset_match,
-                                       locks=locks)
+                                       locks=locks, body_type=body_type or "")
         return (res["positive"], res["negative"], json.dumps(res["outfit"], indent=1))
 
 

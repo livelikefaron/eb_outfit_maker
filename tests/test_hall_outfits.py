@@ -389,6 +389,52 @@ def test_sex_override():
     _count("sex_override_cases", n)
 
 
+def test_body_type_prompt():
+    """Empty body_type leaves the positive prompt as it was; a value is inserted after the lead."""
+    base = G.generate(5, "female")
+    blank = G.generate(5, "female", body_type="")
+    spaces = G.generate(5, "female", body_type="   ")
+    assert base["positive"] == blank["positive"] == spaces["positive"]
+    assert "retain " not in base["positive"]
+    assert base["negative"] == blank["negative"] == spaces["negative"]
+    assert base["outfit"]["slots"] == blank["outfit"]["slots"]
+    assert base["outfit"]["body_type"] == blank["outfit"]["body_type"] == ""
+    female = G.generate(5, "female", body_type="slim")
+    assert female["positive"] == base["positive"].replace(
+        "woman, formal hall courtier",
+        "woman, formal hall courtier, retain her slim body type and proportions", 1)
+    assert female["negative"] == base["negative"]
+    assert female["outfit"]["slots"] == base["outfit"]["slots"]
+    assert female["outfit"]["body_type"] == "slim" and female["outfit"]["sex"] == "female"
+    assert not _repeats(female)
+    male_base = G.generate(5, "male")
+    male = G.generate(5, "male", body_type="broad shoulders, thick heavy torso")
+    assert male["positive"] == male_base["positive"].replace(
+        "man, formal hall courtier",
+        "man, formal hall courtier, retain his broad shoulders, thick heavy torso body type and proportions", 1)
+    assert male["outfit"]["body_type"] == "broad shoulders, thick heavy torso"
+    assert male["outfit"]["slots"] == male_base["outfit"]["slots"]
+    assert not _repeats(male)
+    resolved = G.generate(0, "random", body_type="slim")
+    pronoun = "his" if resolved["outfit"]["sex"] == "male" else "her"
+    assert resolved["positive"].startswith(
+        ("man" if resolved["outfit"]["sex"] == "male" else "woman")
+        + f", formal hall courtier, retain {pronoun} slim body type and proportions")
+    assert "retain their" not in resolved["positive"]
+    assert H.body_retain_clause("other", "slim") == "retain their slim body type and proportions"
+    assert H.body_retain_clause("female", "  ") == ""
+    import nodes
+    node = nodes.HallNPCOutfitGenerator()
+    spec = node.INPUT_TYPES()["optional"]["body_type"]
+    assert spec[0] == "STRING" and spec[1]["default"] == ""
+    wired = node.generate(2, "male", 0, 3, True, sex_override="female", body_type="slim")
+    assert "retain her slim body type and proportions" in wired[0]
+    assert json.loads(wired[2])["sex"] == "female"
+    assert json.loads(wired[2])["body_type"] == "slim"
+    assert node.generate(2, "male", 0, 3, True)[0] == node.generate(2, "male", 0, 3, True, body_type="")[0]
+    _count("body_type_cases", 8)
+
+
 def test_node_wrapper():
     import nodes
     node = nodes.HallNPCOutfitGenerator()
