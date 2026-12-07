@@ -1,6 +1,27 @@
 # Hall NPC nodes (Eternal Bloom) — ComfyUI custom node pack
 
-Five nodes, all under `Eternal Bloom/Hall NPC`: **Hall NPC Outfit Generator**, **Hall NPC Roster (JSON)**, **Hall String Set (10)**, **Hall String Set Picker**, **Hall Load Image By Path**. Built so one big subgraph can be run 100 times with an incrementing INT for an NPC100 list.
+Six nodes, all under `Eternal Bloom/Hall NPC`: **Hall NPC Outfit Generator**, **Hall NPC Roster (JSON)**, **Hall String Set (10)**, **Hall String Set Picker**, **Hall Load Image By Path**, **Outfit Wildcard Template**. Built so one big subgraph can be run 100 times with an incrementing INT for an NPC100 list.
+
+
+## Outfit Wildcard Template
+
+Use **Outfit Wildcard Template (Eternal Bloom)** for outfits outside the Hall's bundled catalog. Its API class type is `OutfitWildcardTemplate`. Send the wildcard pools as a JSON string in `wildcards_json`, or wire a STRING output into that input. The node reads the pools from the prompt and needs no files or extra ComfyUI extensions.
+
+Example ComfyUI API node:
+
+```json
+{
+  "class_type": "OutfitWildcardTemplate",
+  "inputs": {
+    "seed": 42,
+    "positive_template": "adult traveler in __outfit__",
+    "negative_template": "modern logos, plastic fabric",
+    "wildcards_json": "{\"outfit\":[\"linen tunic and pleated trousers\",\"__colour__ wool coat with a matching skirt\"],\"colour\":[\"olive\",\"navy\"]}"
+  }
+}
+```
+
+Each wildcard draws uniformly from its pool, and repeats of the same name reuse the selected value throughout both prompts. Pool entries may refer to other pools. Use whole outfit entries or nested entries when pieces should stay together. An empty string can be a choice. Missing pools and circular references raise an error. The same seed, templates and pools reproduce the same outfit. Output order is positive prompt, negative prompt and outfit JSON containing the resolved selections. The Hall NPC Outfit Generator retains its original data, constraints, and node ID.
 
 ## Hall NPC Outfit Generator
 
